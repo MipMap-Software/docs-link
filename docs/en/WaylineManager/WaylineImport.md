@@ -3,26 +3,22 @@ title: "Wayline Import"
 sidebar_position: 2
 ---
 
-![](/img/en-img/WaylineManager/WaylineImport/0.png)
+## Wayline Import
 
-Refer to [Interface Introduction](./Interface.md) for the entry of wayline import.
+![](/img/en-img/importwayline2.jpg)
 
-### 1. Local import
-Click this area to select and import multiple DJI standard KMZ waylines from local storage. You can also import by dragging KMZ wayline files into this area.
+The entry for wayline import is shown in [Interface Introduction](./Interface.md)
 
-### 2. External import
-Click here to pop up the external import panel. The software automatically detects connected USB devices and can read the wayline list from DJI Fly / DJI Pilot for import. This function does not support iOS devices.
+---
 
-![](/img/en-img/WaylineManager/WaylineImport/1.png)
+### 1. Local Import
+Click this area to select and import multiple DJI standard KMZ wayline files locally. You can also import by dragging KMZ wayline files into this area.
 
-#### 1. Device list
-This section shows devices connected to the PC via USB. You can manually switch devices to read wayline data.
+### 2. External Import
+Click here to open the external import panel. The software automatically reads connected USB devices and loads the wayline list from DJI Fly / DJI Pilot for import. This function does not support iOS devices.
 
-#### 2. Refresh
-Click this button to refresh the device list and wayline data.
+![](/img/en-img/importwayline3.jpg)
 
-#### 3. Wayline
-Click to select one wayline for import. Only single-wayline import is supported at present.
-
-#### 4. Import wayline
-Click to read the wayline file and wayline preview thumbnail (if available) from the mobile device and complete the import.
+- **Refresh**: Click this button to refresh the device list and wayline data
+- **Wayline**: Click to select one wayline for import; only single-wayline import is supported for now
+- **Import Wayline**: Click to read the wayline file and its preview image (if available) from the mobile device and complete the import

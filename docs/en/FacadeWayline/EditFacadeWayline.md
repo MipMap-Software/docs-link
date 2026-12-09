@@ -1,56 +1,43 @@
 ---
-title: "Edit Facade Wayline"
+title: "Edit Facade AOI"
 sidebar_position: 1
 ---
 
-### 1. Draw Survey Area
-In 3D mode, use the left mouse button on the map to define the base edge of the survey area. Move the mouse to adjust the inclination angle of the facade plane, then click the left mouse button on the map to confirm the survey area.
+## Edit Polygonal Facade AOI
 
-Right-click to undo one step during drawing.
+### 1. Draw the AOI
+After setting the takeoff point, use the left mouse button on the 3D map to define the base edge of the AOI in sequence. Once the base edge is confirmed, move the mouse to adjust the inclination angle of the facade, then click the left mouse button on the map to confirm and finish drawing the AOI.
 
-Press Esc to restart drawing.
+- Right-click during drawing to undo the last vertex.
+- Press the `Esc` key during drawing to cancel the current drawing and restart.
 
-![](/img/en-img/FacadeWayline/EditFacadeWayline/0.gif)
+![](/img/en-img/facadeaoi.jpg)
 
-### 2. Delete Survey Area
-Left-click the survey area to activate it, then press Backspace or DELETE to delete the survey area.
+### 2. Edit AOI Vertices
+Click the AOI with the left mouse button to select it.
 
-![](/img/en-img/FacadeWayline/EditFacadeWayline/1.gif)
+![](/img/en-img/editaoivertices4.jpg)
 
-### 3. Edit Survey Area Vertices
-Left-click the survey area to activate it.
+- **Add Vertex**: Click the ![](/img/en-img/addvertex.jpg) button to add a new vertex at this position.
 
-### 4. Add Vertex
-Click the ![](/img/en-img/FacadeWayline/EditFacadeWayline/2.png) button to add a new vertex at the button position.
+- **Move Vertex**: Hold and drag the vertex ![](/img/en-img/movevertex.jpg) with the left mouse button to adjust its position. Release the left mouse button after moving to the target position.
 
-![](/img/en-img/FacadeWayline/EditFacadeWayline/2.gif)
+- **Delete Vertex**: Right-click the vertex ![](/img/en-img/deletevertex.jpg) to delete it.
 
-### 5. Delete Vertex
-Right-click on a vertex ![](/img/en-img/FacadeWayline/EditFacadeWayline/3.png) to remove that vertex.
+### 3. Translate, Rotate and Scale the AOI
+Click the AOI with the left mouse button to select it.
 
-![](/img/en-img/FacadeWayline/EditFacadeWayline/3.gif)
+![](/img/en-img/editaoi4.jpg)
 
-### 6. Move Vertex
-Hold the left mouse button on the vertex ![](/img/en-img/FacadeWayline/EditFacadeWayline/3.png) and drag the mouse to reposition the vertex. Release the mouse once the target position is reached to finish moving.
+- **Translate AOI**: Hold and drag the axis with the left mouse button to translate the entire AOI. Release the left mouse button once the target position is reached.
 
-![](/img/en-img/FacadeWayline/EditFacadeWayline/4.gif)
+![](/img/en-img/movefacade.jpg)
 
-### 7. Translate, Rotate and Scale Survey Area
-Left-click the survey area to activate it.
+- **Rotate AOI**: Hold and drag the gimbal ring with the left mouse button to rotate the AOI around the corresponding axis; release the left button after adjusting to the target angle.
 
-#### a. Translate Survey Area
-Hold the left mouse button on the direction axis ![](/img/en-img/FacadeWayline/EditFacadeWayline/4.png) and drag the mouse to translate the entire survey area. Release the mouse once the target position is reached to finish translation.
+![](/img/en-img/rotatefacade.jpg)
 
-![](/img/en-img/FacadeWayline/EditFacadeWayline/5.gif)
+ **Scale AOI**: Hold the `Ctrl` key, then hold and drag any vertex ![](/img/en-img/movevertex.jpg) with the left mouse button to scale the entire AOI. Release the left mouse button once the target size is reached.
 
-#### b. Rotate Survey Area
-Hold the left mouse button on the rotation ring ![](/img/en-img/FacadeWayline/EditFacadeWayline/5.png) and drag the mouse to rotate the entire survey area. Release the mouse once the target angle is reached to finish rotation.
-
-![](/img/en-img/FacadeWayline/EditFacadeWayline/6.gif)
-
-#### c. Scale Survey Area
-Hold Ctrl + left mouse button on the ![](/img/en-img/FacadeWayline/EditFacadeWayline/3.png) handle and drag the mouse to scale the entire survey area. Release the mouse once the target size is reached to finish scaling.
-
-![](/img/en-img/FacadeWayline/EditFacadeWayline/7.gif)
-
-Refer to the Common Settings section for other parameters.
+### 4. Delete the AOI
+Click the AOI with the left mouse button to select it, then press the `Backspace` or `Delete` key to delete the AOI and redraw it.

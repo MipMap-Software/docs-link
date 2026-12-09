@@ -2,41 +2,39 @@
 title: "单航点编辑"
 sidebar_position: 6
 ---
+
+## 单航点编辑
 ### 1. 参数精细化编辑
-![](/img/cn-img/WaypointWayline/SingleWaypointEdit/image-0.png)
 
-在左侧面板点击[1]处![](/img/cn-img/WaypointWayline/SingleWaypointEdit/image-1.png)按钮即可查看航点列表，在航点列表[2]处选中一个航点，而后在[3]处选中"航点"![](/img/cn-img/WaypointWayline/SingleWaypointEdit/image-7.png)，即可看到航点当前的参数
+![](/img/cn-img/参数编辑.jpg)
 
+航点参数**默认跟随全局配置**
 
+- 点击左侧面板图标打开航点列表，选中目标航点,在右侧面板切换至航点标签页，查看该航点参数。
+- 点击参数旁解锁图标![](/img/cn-img/不跟随.jpg)，取消全局跟随，即可修改参数
 
-航点参数默认与全局保持一致，也可单独设置参数，单独设置参数前，需要点击参数的![](/img/cn-img/WaypointWayline/SingleWaypointEdit/image-2.png)按钮取消参数全局跟随![](/img/cn-img/WaypointWayline/SingleWaypointEdit/image-8.png)，而后即可单独设置参数；重新点击![](/img/cn-img/WaypointWayline/SingleWaypointEdit/image-9.png)按钮可恢复全局跟随![](/img/cn-img/WaypointWayline/SingleWaypointEdit/image-2.png)，参数将自动修改，与全局保持一致
+- 再次点击锁定图标![](/img/cn-img/跟随.jpg)，恢复全局跟随，参数自动同步为全局设置。
 
+### 2. 地图可视化调整航点位置
+选中激活航点后，支持在地图中拖拽快速调整位置与高程：
+- **平移航点** ：鼠标左键按住航点拖动，松开鼠标完成位置更新
 
+![](/img/cn-img/移动航点.jpg)
 
-### 2. 航点位置粗略更新
-航点支持平移、调整高度，在地图上使用鼠标左建点击航点，以此选中并激活航点
+- **修改高程** ：按住 `Alt + 鼠标左键` 拖动航点，调整航点高度
 
-在激活态下，鼠标左键按下航点，再移动鼠标，即可平移航点，鼠标左键松开时完成编辑
-
-在激活态下，Alt+鼠标左键按下航点，再移动鼠标，即可调整航点的高程，鼠标左键松开时完成编辑
-
-![](/img/cn-img/WaypointWayline/SingleWaypointEdit/image-0.gif)
+![](/img/cn-img/调整航点高度.jpg)
 
 ### 3. 航点右键菜单
-在左侧面板选中某个航点后右键
+在左侧航点列表选中航点后右键，可执行以下操作：
 
-![](/img/cn-img/WaypointWayline/SingleWaypointEdit/image-3.png)
+![](/img/cn-img/航点菜单.jpg)
 
-可删除航点、快速清空航点上的动作、将航点的动作列表复制为模板、将航点设置为禁止返航点
+- **删除航点** : 删除选中的航点
+- **清空动作** ：清空选中航点的所有动作
+- **复制为动作模板** ：将当前航点的动作列表复制为动作模板
+- **为航点应用动作模板** ：将已复制的动作模板应用到当前航点
 
-动作模板复制后，可通过右键菜单将动作模板应用给其他航点
+### 4. 调整航点先后顺序
 
-![](/img/cn-img/WaypointWayline/SingleWaypointEdit/image-4.png)
-
-### 4. 航点位置交换
-![](/img/cn-img/WaypointWayline/SingleWaypointEdit/image-5.png)
-
-在左侧航点列表，鼠标左键按下航点图标![](/img/cn-img/WaypointWayline/SingleWaypointEdit/image-6.png)，而后上下拖拽航点，到达目标航点后松开鼠标，即可交换两个航点的位置
-
-![](/img/cn-img/WaypointWayline/SingleWaypointEdit/image-1.gif)
-
+在左侧航点列表，鼠标左键按住航点条目上下拖拽，在目标位置松开鼠标，即可调整航点顺序，改变航线执行次序。

@@ -3,54 +3,47 @@ title: "编辑斜面测区"
 sidebar_position: 1
 ---
 
+## 编辑面状测区
+
 ### 1. 绘制测区
-3D模式下，在地图上使用鼠标左键定义测区底边，再移动鼠标调整斜面倾角，而后在地图上单击鼠标左键确认测区
 
-绘制过程中右键可回退一步
+设置完起飞点后，在3D模式地图上使用鼠标左键依次定义测区底边。底边确认后，移动鼠标调整斜面倾角，而后在地图上单击鼠标左键确认测区，完成测区绘制。
 
-绘制过程中按下Esc可重新绘制
+- 绘制过程中，右键可撤销上一个顶点。
+- 绘制过程中，按 `Esc` 键可取消当前绘制并重新开始。
 
-![](/img/cn-img/FacadeWayline/EditFacadeWayline/0.gif)
+![](/img/cn-img/斜面航线.jpg)
 
-### 2. 删除测区
-鼠标左键点击测区，使测区进入激活态，再点击回退键（BackSpace）或DELETE建即可删除测区
 
-![](/img/cn-img/FacadeWayline/EditFacadeWayline/1.gif)
+### 2. 编辑测区顶点
 
-### 3. 编辑测区顶点
-鼠标左键点击测区，使测区进入激活态
+使用鼠标左键单击测区，使测区进入选中状态。
 
-#### 4. 新增顶点
-点击![](/img/cn-img/FacadeWayline/EditFacadeWayline/2.png)按钮可在按钮处添加新顶点
+![](/img/cn-img/编辑斜面顶点.jpg)
 
-![](/img/cn-img/FacadeWayline/EditFacadeWayline/2.gif)
+- **新增顶点** ：单击![](/img/cn-img/添加节点.jpg) 按钮，可在该按钮所在位置添加新顶点。
 
-#### 5. 删除顶点
-![](/img/cn-img/FacadeWayline/EditFacadeWayline/3.png)在顶点处右键可删除此顶点
+- **移动顶点** ：使用鼠标左键按住顶点![](/img/cn-img/移动节点.jpg) 并拖动，可调整顶点位置。移动到目标位置后，松开鼠标左键，完成移动。
 
-![](/img/cn-img/FacadeWayline/EditFacadeWayline/3.gif)
+- **删除顶点** ：在顶点![](/img/cn-img/删除节点.jpg)上单击鼠标右键，可删除该顶点。
 
-#### 6. 移动顶点
-鼠标左键按下![](/img/cn-img/FacadeWayline/EditFacadeWayline/3.png)顶点后移动鼠标，可修改顶点位置，到指定位置后，松开鼠标，完成移动
+### 3. 平移、旋转和缩放测区
 
-![](/img/cn-img/FacadeWayline/EditFacadeWayline/4.gif)
+使用鼠标左键单击测区，使测区进入选中状态。
 
-### 7. 测区平移、旋转、缩放
-鼠标左键点击测区，使测区进入激活态
+![](/img/cn-img/编辑斜面测区.jpg)
 
-#### a. 平移测区
-鼠标左键按下方向轴![](/img/cn-img/FacadeWayline/EditFacadeWayline/4.png)后移动鼠标，可整体平移测区，到指定位置后，松开鼠标，完成平移
+- **平移测区** ：使用鼠标左键按住坐标轴并拖动，可整体平移测区。移动到目标位置后，松开鼠标左键，完成平移。
 
-![](/img/cn-img/FacadeWayline/EditFacadeWayline/5.gif)
+![](/img/cn-img/移动斜面测区.jpg)
 
-#### b. 旋转测区
-鼠标左键按下旋转环![](/img/cn-img/FacadeWayline/EditFacadeWayline/5.png)后移动鼠标，可整体旋转测区，转动到指定位置后，松开鼠标，完成旋转
 
-![](/img/cn-img/FacadeWayline/EditFacadeWayline/6.gif)
+- **旋转测区** ：使用鼠标左键按住万向环（gimbal 旋转环）拖动，即可绕对应轴旋转测区；调整至目标角度后松开左键，完成旋转。
 
-#### c. 缩放测区
-Ctrl+鼠标左键按下![](/img/cn-img/FacadeWayline/EditFacadeWayline/3.png)按钮后移动鼠标，可整体缩放测区，转动到指定位置后，松开鼠标，完成缩放
+![](/img/cn-img/旋转斜面测区.jpg)
 
-![](/img/cn-img/FacadeWayline/EditFacadeWayline/7.gif)
+**缩放测区** ：按住 `Ctrl` 键，同时使用鼠标左键按住任意顶点![](/img/cn-img/移动节点.jpg) 按钮并拖动，可整体缩放测区。调整到目标大小后，松开鼠标左键，完成缩放。
 
-其他参数见 公共设置 章节
+### 4. 删除测区
+
+使用鼠标左键单击测区，使测区进入选中状态，然后按 `Backspace` 键或 `Delete` 键可删除测区，重新绘制。

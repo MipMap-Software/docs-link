@@ -1,36 +1,46 @@
 ---
 title: "航点类型"
-sidebar_position: 21
+sidebar_position: 10
 ---
+## 航点类型
 
-![](/img/cn-img/WaypointWayline/WaypointType/0.png)
+![](/img/cn-img/航点类型.jpg)
 
-此设置项仅对航点航线有效，设置全局航点类型，不同机型支持的航点类型有所不同，面对不同航点类型，飞行器在执行航线时的路径有所不同，到点停的航线更费电，因为飞行器需要刹停，到点不停的航线更省电
+左侧①为全局航点类型设置；右侧②为选中的单航点类型设置。
+
+- **到点停类型**：飞行器抵达每个航点时需减速刹停并悬停，但频繁加减速会**消耗更多电量**。
+- **过点不停 / 提前转弯类型**：飞行器在航点处无需刹停、平滑过渡，飞行路径更连贯，**更加省电**。
 
 ### 1. 协调转弯
-![](/img/cn-img/WaypointWayline/WaypointType/1.png)
 
-飞行器不会经过航点，而是提前转弯
+![](/img/cn-img/协调转弯.jpg)
+
+在接近航点前提前开始转弯，轨迹为平滑圆弧，不经过航点。
 
 ### 2. 直线飞行
-![](/img/cn-img/WaypointWayline/WaypointType/2.png)
 
-飞行器沿直线飞行
+![](/img/cn-img/直线飞行.jpg)
+
+飞行器沿直线飞到航点后悬停，完成航点动作后再转向飞往下一航点。
 
 ### 3. 平滑过点
-![](/img/cn-img/WaypointWayline/WaypointType/3.png)
+
+![](/img/cn-img/平滑过点.jpg)
 
 飞行器会经过航点，但不会直线经过航点，而是会提前一段距离转弯
 
 ### 4. 曲线飞行
-![](/img/cn-img/WaypointWayline/WaypointType/4.png)
 
-飞行器使用贝塞尔曲线进行飞行
+![](/img/cn-img/曲线飞行.jpg)
+
+飞行器使用贝塞尔曲线进行飞行。
+
+飞行弯曲路径可能与直线路径存在较大位差，航段将使用同色虚线表达直线路径（非实际执行路径），弯曲路径为实际执行路径
 
 :::warning
 **曲线飞行在航点高程相差较大时，航段可能出现下弯引起高程下降，该特性可能引发飞行安全事故，建议规划航线时仔细检查各航段**
 
-![](/img/cn-img/WaypointWayline/WaypointType/5.png)
+![](/img/cn-img/曲线飞行2.jpg)
 
 （曲线飞行航段间的高程下降）
 :::

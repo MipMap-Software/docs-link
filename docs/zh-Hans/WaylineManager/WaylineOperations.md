@@ -2,33 +2,30 @@
 title: "航线操作"
 sidebar_position: 3
 ---
-![](/img/cn-img/WaylineManager/WaylineOperations/image-0.png)
 
-航线操作入口见 [界面介绍](./Interface.md)
+## 航线操作
+![](/img/cn-img/航线操作.jpg)
+
+航线操作入口位置说明参见 [界面介绍](./Interface.md)
+
+---
 
 ### 1. 修改名称
-点击后可修改航线的名称
-
-![](/img/cn-img/WaylineManager/WaylineOperations/image-3.png)
+点击进入编辑状态，修改当前航线名称。
 
 ### 2. 编辑航线
-点击后进入航线编辑页
+点击跳转至航线编辑页面，调整航线各类参数。
 
 ### 3. 航线导出
-点击后将弹出航线导出面板，可将单个航线导出  
-单个航线导出至本地时，软件将自动同步导出航线未插值轨迹kml（用于飞行报备）、航线测区kml  
-具体见 [航线导出](./WaylineExport.md)
+点击唤起航线导出面板，支持单条航线导出至本地。导出时软件同步生成两套KML文件：航线未插值轨迹KML（可用于飞行报备）、航线测区范围KML。
+详细规则参见 [航线导出](./WaylineExport.md)。
 
 ### 4. 查看位置
-点击后可查看航线文件在设备本地的位置
-
-![](/img/cn-img/WaylineManager/WaylineOperations/image-1.png)
+点击打开文件目录，定位该航线文件在本地存储路径。
 
 ### 5. 复制航线
-将航线复制一份作为备份，参数完全相同，可用于快速创建其他设备的同参数航线
-
-![](/img/cn-img/WaylineManager/WaylineOperations/image-2.png)
+复制生成一条参数完全一致的新航线，可作为备份，也可快速复用现有参数，适配其他飞行器作业。
 
 ### 6. 删除航线
-将航线删除，不可恢复
+删除当前航线，删除后数据无法恢复，请谨慎操作。
 

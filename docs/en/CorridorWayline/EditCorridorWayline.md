@@ -1,62 +1,40 @@
 ---
-title: "Edit Corridor Wayline"
+title: "Edit Corridor AOI"
 sidebar_position: 1
 ---
 
-### 1. Draw Centerline
-Use the left mouse button to define centerline vertices on the map. Then left-click the button ![](/img/en-img/CorridorWayline/EditCorridorWayline/0.png) or double-click the left mouse button to finish centerline editing.
+## Edit Corridor AOI
 
-Right-click to undo vertices during drawing.
+### 1. Draw the AOI Centerline
+After setting the takeoff point, use the left mouse button to define the vertices of the centerline on the map in sequence. Once all vertices are placed, double-click the left mouse button or click the ![](/img/en-img/ok.jpg) icon on the vertex to finish drawing the AOI centerline.
 
-Press Esc to restart drawing.
+- Right-click during drawing to undo the last vertex.
+- Press the `Esc` key during drawing to cancel the current drawing and restart.
 
-![](/img/en-img/CorridorWayline/EditCorridorWayline/0.gif)
+![](/img/en-img/CorridorWayline2.jpg)
 
-### 2. Delete Survey Area
-Left-click the centerline to activate the survey area, then press Backspace or DELETE to delete the survey area.
+### 2. Edit AOI Vertices
+Click the AOI with the left mouse button to select it.
 
-![](/img/en-img/CorridorWayline/EditCorridorWayline/1.gif)
+![](/img/en-img/editaoivertices3.jpg)
 
-### 3. Edit Centerline Vertices
-Left-click the centerline to activate the survey area. Press ESC to exit the active state.
+- **Add Vertex**: Click the ![](/img/en-img/addvertex.jpg) button to add a new vertex at this position.
 
-### 4. Add Vertex
-Click the ![](/img/en-img/CorridorWayline/EditCorridorWayline/1.png) button to insert a new vertex at that position.
+- **Move Vertex**: Hold and drag the vertex ![](/img/en-img/movevertex.jpg) with the left mouse button to adjust its position. Release the left mouse button after moving to the target position.
 
-![](/img/en-img/CorridorWayline/EditCorridorWayline/2.gif)
+- **Delete Vertex**: Right-click the vertex ![](/img/en-img/deletevertex.jpg) to delete it.
 
-You may also click directly on the target map location to append a new vertex to the end of the centerline.
+### 3. Translate, Rotate and Scale the AOI
+Click the AOI with the left mouse button to select it.
 
-![](/img/en-img/CorridorWayline/EditCorridorWayline/8.gif)
+![](/img/en-img/editaoi3.jpg)
 
-### 5. Delete Vertex
-![](/img/en-img/CorridorWayline/EditCorridorWayline/2.png) Right-click on a vertex to remove it.
+- **Translate AOI**: Hold and drag the ![](/img/en-img/aoi.jpg) button with the left mouse button to translate the entire AOI. Release the left mouse button after moving to the target position.
 
-![](/img/en-img/CorridorWayline/EditCorridorWayline/3.gif)
+- **Rotate AOI**: Hold the `Ctrl` key and hold the ![](/img/en-img/aoi.jpg) button with the left mouse button while dragging to rotate the entire AOI. Release the left mouse button after rotating to the target angle.
 
-### 6. Move Vertex
-Hold the left mouse button on the ![](/img/en-img/CorridorWayline/EditCorridorWayline/2.png) vertex and drag the mouse to reposition it. Release the mouse once the desired position is reached to complete the move.
+- **Scale AOI**: Hold the `Ctrl` key and hold any vertex ![](/img/en-img/movevertex.jpg) with the left mouse button while dragging to scale the entire AOI. Release the left mouse button after adjusting to the target size.
 
-![](/img/en-img/CorridorWayline/EditCorridorWayline/4.gif)
+### 4. Delete the AOI
+Click the AOI with the left mouse button to select it, then press the `Backspace` or `Delete` key to delete the AOI and redraw it.
 
-### 7. Translate, Rotate and Scale Survey Area
-Left-click the survey area to activate it.
-
-#### a. Translate Survey Area
-Hold the left mouse button on the ![](/img/en-img/CorridorWayline/EditCorridorWayline/3.png) button and drag the mouse to translate the entire survey area. Release the mouse after positioning to complete translation.
-
-![](/img/en-img/CorridorWayline/EditCorridorWayline/5.gif)
-
-#### b. Rotate Survey Area
-Hold Ctrl + left mouse button on the ![](/img/en-img/CorridorWayline/EditCorridorWayline/3.png) button and drag the mouse to rotate the whole survey area. Release the mouse after rotation to confirm.
-
-![](/img/en-img/CorridorWayline/EditCorridorWayline/6.gif)
-
-#### c. Scale Survey Area
-Hold Ctrl + left mouse button on the ![](/img/en-img/CorridorWayline/EditCorridorWayline/2.png) button and drag the mouse to scale the entire survey area. Release the mouse after adjustment to confirm scaling.
-
-![](/img/en-img/CorridorWayline/EditCorridorWayline/7.gif)
-
-### Terrain Following
-This mission type supports terrain following. See [AGL](../CommonSettings/FlightAltitude#_3-agl).
-For other parameters, refer to the Common Settings chapter.

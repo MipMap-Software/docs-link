@@ -2,45 +2,37 @@
 title: "添加航点"
 sidebar_position: 4
 ---
-点击左侧面板的![](/img/cn-img/WaypointWayline/AddWaypoint/image-0.png)按钮可查看航点列表
 
-### 1. 右键直接添加
+## 添加航点
 
-![](/img/cn-img/WaypointWayline/AddWaypoint/image-1.png)
+点击左侧面板的![](/img/cn-img/航点列表.jpg)按钮，打开航点列表面板，查看当前航线全部航点。
 
-添加相对起飞点后，在地图上目标位置右键即可添加航点，直接添加的航点，**将使用全局设置参数**，后续可手动修改
+![](/img/cn-img/添加航点.jpg)
 
+---
 
-### 2. 右键相对添加
-当场景内已存在航点时，可相对最后一个航点添加新航点
+### 1. 在虚拟飞行器当前位置添加航点
+在虚拟飞行预览状态下，按下 `Space` 快捷键，或使用添加动作按钮，可在虚拟飞行器当前位置生成航点。
+- 航点高程取自虚拟飞行器当前高程；其余参数默认跟随全局航线配置，支持后续单独编辑
+- 若手动调整过虚拟飞行器高程，航点高程会和全局高度参数产生差异
 
-![](/img/cn-img/WaypointWayline/AddWaypoint/image-2.png)
+> [!tip]按下 Shift + Space ，可在当前选中航点的后方插入新航点，新航点直接复用选中航点的全部参数。
 
-相对添加的航点，**将使用参考航点（最后一个航点）的设置参数**，后续可手动修改
+### 2. 地图右键直接添加航点
 
+完成参考起飞点配置后，在地图目标位置右键，选择「新增航点」完成创建。
+通过该方式新增的航点，**默认继承全局航线参数**，创建完成后可单独修改航点各项配置。
 
-
-### 3. 在虚拟飞行器位置处添加航点
-虚拟飞行时，可通过Space快捷键或添加动作以此在虚拟飞行器位置处添加航点
-
-![](/img/cn-img/WaypointWayline/AddWaypoint/image-3.png)
-
-此处添加的航点，**高程将使用飞行器高程，其他参数与全局设置参数一致**，后续可手动修改
-
-飞行器高程默认与全局设置参数一致，若手动变更过飞行器高程，则与全局设置不一致
+航线中已经存在航点时，支持相对最后一个航点前/后插入航点。
+该方式创建的航点，**直接复用末尾参考航点的全部参数**，创建后支持单独调整。
 
 
+### 3. 航点颜色标识说明
 
-使用Shift+Space快捷键可在当前选中的航点（如4号）后添加航点，新添加的航点参数将与4号航点相同
+航点图标颜色用于快速区分航点状态：
 
+- **绿色航点** ![](/img/cn-img/绿色航点.jpg)：航点所有参数和全局航线配置保持一致
 
+- **蓝色航点** ![](/img/cn-img/蓝色航点.jpg)：航点参数已单独修改，和全局配置不一致
 
-### 4. 航点样式
-![](/img/cn-img/WaypointWayline/AddWaypoint/image-4.png)
-
-当航点所有参数与全局一致时，航点为绿色![](/img/cn-img/WaypointWayline/AddWaypoint/image-5.png)![](/img/cn-img/WaypointWayline/AddWaypoint/image-9.png)
-
-当航点参数并非与全局一致时，航点为蓝色![](/img/cn-img/WaypointWayline/AddWaypoint/image-6.png)![](/img/cn-img/WaypointWayline/AddWaypoint/image-10.png)
-
-当航点存在警告信息（距地过近、动作参数不合法等）时，航点为橙色![](/img/cn-img/WaypointWayline/AddWaypoint/image-7.png)![](/img/cn-img/WaypointWayline/AddWaypoint/image-11.png)
-
+- **橙色航点** ![](/img/cn-img/黄色航点.jpg)：航点存在异常警告，例如离地高度不足、动作参数非法等，需要检查修正

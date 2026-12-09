@@ -1,54 +1,43 @@
 ---
-title: "Mini Map"
+title: "Minimap"
 sidebar_position: 3
 ---
-![](/img/en-img/WaypointWayline/MiniMap/image-0.png)
 
-### 1. Map Controls
-The mini map displays the virtual aircraft's camera view by default.
+## Minimap
 
-#### a. Gimbal Yaw and Pitch Angle
-Hold down the left mouse button and drag horizontally to adjust the gimbal yaw angle of the virtual aircraft; drag vertically to adjust the gimbal pitch angle.
+The minimap in the lower-left corner displays the real-time preview from the virtual aircraft’s onboard camera by default.
 
-![](/img/en-img/WaypointWayline/MiniMap/image-0.gif)
+It supports gimbal attitude adjustment, camera zoom, shooting range preview, view switching and simulation recording, so you can visually verify the capture effect during waypoint editing.
 
-#### b. Zoom Factor
-Use the mouse scroll wheel to adjust the camera zoom factor of the virtual aircraft.
+![](/img/en-img/minimap.jpg)
 
-![](/img/en-img/WaypointWayline/MiniMap/image-1.gif)
+---
+### 1. View Display Switch
 
-#### c. Gimbal Roll Angle
-If the aircraft model supports gimbal roll adjustment, hold down the right mouse button and drag horizontally to modify the virtual aircraft's gimbal roll angle.
+Click the ![](/img/en-img/switch.jpg) button to switch the current virtual camera feed to the main map view.
 
-![](/img/en-img/WaypointWayline/MiniMap/image-2.gif)
+### 2. Camera Preview Switch
+For multi-camera drone models, the minimap allows quick switching between preview feeds of different cameras.
 
-#### d. Gimbal Look-at Target
-Double-click a position on the mini map, and the virtual aircraft will automatically adjust the gimbal to face the target location.
+Click the corresponding camera tab button at ![](/img/en-img/camera.jpg) to switch preview views such as Wide and Zoom.
 
-![](/img/en-img/WaypointWayline/MiniMap/image-4.gif)
+### 3. Map Controls
+#### a. Gimbal Yaw and Pitch Adjustment
+Hold and drag with the left mouse button: drag horizontally to adjust gimbal yaw, drag vertically to adjust gimbal pitch, changing the camera direction in real time.
 
-#### e. View Display Toggle
-Click the ![](/img/en-img/WaypointWayline/MiniMap/image-1.png) button to project the virtual camera view onto the main map.
+#### b. Camera Zoom Adjustment
+Scroll the mouse wheel to continuously adjust the zoom factor of the active camera and preview the framing at different zoom levels.
 
-![](/img/en-img/WaypointWayline/MiniMap/image-3.gif)
+#### c. Gimbal Roll Adjustment
+Only available for models that support gimbal roll control. Hold the right mouse button and drag horizontally to change the gimbal roll angle.
 
-### 2. Camera Preview Switching
-For multi-camera aircraft models, the mini map supports preview of different cameras.
+#### d. Gimbal Pointing to Target
+Double-click any position inside the minimap preview. The gimbal will automatically rotate to aim the camera at that target point.
 
-![](/img/en-img/WaypointWayline/MiniMap/image-2.png)
+### 4. Shooting Range Preview
 
-Click the button to switch camera previews.
-
-### 3. Capture Coverage Preview
-![](/img/en-img/WaypointWayline/MiniMap/image-3.png)
-
-1. Capture coverage preview for the active camera (wide-angle camera)
-2. Capture coverage preview for zoom camera, marked with a rectangle. A prompt will appear if the current zoom level uses digital zoom instead of optical zoom.
-3. Capture coverage preview for infrared (IR) camera, marked with a rectangle.
-4. Capture center: indicates the capture center point and the straight-line distance from the camera to the capture center (terrain and model considered). This distance is for reference only.
-
-### 4. Video Recording
-![](/img/en-img/WaypointWayline/MiniMap/image-4.png)
-
-When the virtual camera view is displayed on the main map, you can record the virtual camera feed. The software exports a video file together with an SRT subtitle file.
-Do not minimize the software during recording, otherwise the video frame rate may drop significantly.
+Rectangular frames indicate the field of view for each camera:
+1. **Wide camera**: Shows the coverage of the wide camera
+2. **IR camera**: Rectangle marks the field of view of the infrared camera
+3. **Zoom camera**: Rectangle marks the field of view of the zoom camera; an on-screen prompt appears if digital zoom is active
+4. **Capture center**: Marks the camera’s aiming center and shows the straight-line distance from the camera to the center point (the calculation incorporates terrain and 3D models; the value is for reference only)

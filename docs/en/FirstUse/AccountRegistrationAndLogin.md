@@ -3,6 +3,8 @@ title: "Account Registration And Login"
 sidebar_position: 2
 ---
 
+## Account Registration And Login
+
 ### Register an Account
 After installing the software, double-click the desktop shortcut to open the MipMap Link login screen.
 
@@ -13,7 +15,7 @@ After installing the software, double-click the desktop shortcut to open the Mip
 >4. Click Register
 >5. Check your email inbox, open the verification email, and follow the link to complete account registration
 
-![](/img/en-img/FirstUse/AccountRegistrationAndLogin/image-1.png)
+![](/img/en-img/RegisterAnAccount.jpg)
 
 ---
 ### Log In to Your Account
@@ -24,5 +26,7 @@ You may check the boxes for "Remember Password" and "Auto Login" when signing in
 
 > [!warning] Only perform this operation on trusted devices to prevent account information leakage.
 
-![](/img/en-img/FirstUse/AccountRegistrationAndLogin/image-0.png)
+![](/img/en-img/login.jpg)
+
+
 

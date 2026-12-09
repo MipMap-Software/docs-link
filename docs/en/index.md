@@ -1,71 +1,138 @@
 ---
-title: "Software Overview"
+title: "Overview"
 sidebar_position: 1
 ---
 
-## Software Overview
+## Overview
 
 ### Feature List
-| **Feature** | |
-| --- | --- |
-| **1** | **Support mission planning for industrial / consumer-grade UAVs** |
-| **2** | **Support waypoint missions, nadir mapping missions, four-oblique / three-oblique / grid oblique / orbit oblique missions, and inclined surface mission planning** |
-| **3** | **Export mission KMZ, track KML, and survey area KML to local storage / remote controller / mobile device / USB flash drive** |
-| **4** | **Import standard KMZ missions from local storage / DJI Pilot / DJI Fly, with preview and editing capabilities** |
-| **5** | **Overlay local Mipmap Desktop / third-party DOM / PNTS / B3DM tiles and GeoTIFFs into the scene** |
-| **6** | **Support mission flight simulation and simulation video recording** |
 
-### Supported Device List
-| **Model** | **Type** |
-| --- | --- |
-| **Air 3** | **Consumer-grade UAV** |
-| **Air 3S** | **Consumer-grade UAV** |
-| | |
-| **Mini 4 Pro** | **Consumer-grade UAV** |
-| **Mini 5 Pro** | **Consumer-grade UAV** |
-| | |
-| **Lito** | **Consumer-grade UAV** |
-| | |
-| **Mavic 3** | **Consumer-grade UAV** |
-| **Mavic 3 Cine** | **Consumer-grade UAV** |
-| **Mavic 3 Classic** | **Consumer-grade UAV** |
-| **Mavic 3 Pro** | **Consumer-grade UAV** |
-| **Mavic 3 Pro Cine** | **Consumer-grade UAV** |
-| | |
-| **Mavic 4 Pro** | **Consumer-grade UAV** |
-| | |
-| **Matrice 30** | **Industrial-grade UAV** |
-| **Matrice 30T** | **Industrial-grade UAV** |
-| | |
-| **Mavic 3E** | **Industrial-grade UAV** |
-| **Mavic 3T** | **Industrial-grade UAV** |
-| **Mavic 3T Advance** | **Industrial-grade UAV** |
-| | |
-| **Matrice 3D** | **Industrial-grade UAV** |
-| **Matrice 3TD** | **Industrial-grade UAV** |
-| | |
-| **Matrice 4E** | **Industrial-grade UAV** |
-| **Matrice 4T** | **Industrial-grade UAV** |
-| | |
-| **Matrice 4D** | **Industrial-grade UAV** |
-| **Matrice 4TD** | **Industrial-grade UAV** |
-| | |
-| **Matrice 300 RTK** | **Industrial-grade UAV** |
-| **Matrice 350 RTK** | **Industrial-grade UAV** |
-| **Matrice 400** | **Industrial-grade UAV** |
-| | |
-| **XT2** | **Industrial Payload** |
-| **H20** | **Industrial Payload** |
-| **H20T** | **Industrial Payload** |
-| **H20N** | **Industrial Payload** |
-| **H30** | **Industrial Payload** |
-| **H30T** | **Industrial Payload** |
-| **L1** | **Industrial Payload** |
-| **L2** | **Industrial Payload** |
-| **L3** | **Industrial Payload** |
-| **P1-24mm** | **Industrial Payload** |
-| **P1-35mm** | **Industrial Payload** |
-| **P1-50mm** | **Industrial Payload** |
+<table style="width: 100%; table-layout: fixed;">
+<tbody>
+<tr>
+<td width="10%" align="center"><strong>01</strong></td>
+<td><strong>Supports flight mission planning for industrial and consumer drones</strong></td>
+</tr>
+<tr>
+<td align="center"><strong>02</strong></td>
+<td><strong>Supports waypoint, patrol, orthomosaic, four-oblique / three-oblique / cross oblique / ring oblique, strip and inclined-surface mission planning</strong></td>
+</tr>
+<tr>
+<td align="center"><strong>03</strong></td>
+<td><strong>Supports exporting mission KMZ, track KML and survey area KML to local storage, remote controller, mobile device or USB drive</strong></td>
+</tr>
+<tr>
+<td align="center"><strong>04</strong></td>
+<td><strong>Supports importing standard KMZ missions from local storage, DJI Pilot and DJI Fly for preview and editing</strong></td>
+</tr>
+<tr>
+<td align="center"><strong>05</strong></td>
+<td><strong>Supports overlaying local Mipmap Desktop and third-party DOM, PNTS, B3DM Tiles, GLB Tiles and GeoTIFF into the scene</strong></td>
+</tr>
+<tr>
+<td align="center"><strong>06</strong></td>
+<td><strong>Supports mission flight simulation and simulation video recording</strong></td>
+</tr>
+</tbody>
+</table>
+
+---
+
+### Supported Devices
+
+#### Consumer Drones / Panoramic Drones
+
+<table>
+<tbody>
+<tr>
+<td width="33.33%" align="center"><strong>Air 3</strong></td>
+<td width="33.33%" align="center"><strong>Air 3S</strong></td>
+<td width="33.33%" align="center"><strong>Mini 4 Pro</strong></td>
+</tr>
+<tr>
+<td align="center"><strong>Mini 5 Pro</strong></td>
+<td align="center"><strong>Lito</strong></td>
+<td align="center"><strong>Mavic 3</strong></td>
+</tr>
+<tr>
+<td align="center"><strong>Mavic 3 Cine</strong></td>
+<td align="center"><strong>Mavic 3 Classic</strong></td>
+<td align="center"><strong>Mavic 3 Pro</strong></td>
+</tr>
+<tr>
+<td align="center"><strong>Mavic 3 Pro Cine</strong></td>
+<td align="center"><strong>Mavic 4 Pro</strong></td>
+<td align="center"><strong>Avata 360</strong></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+
+#### Industrial Drones
+
+<table>
+<tbody>
+<tr>
+<td width="33.33%" align="center"><strong>Matrice M30</strong></td>
+<td width="33.33%" align="center"><strong>Matrice M30 T</strong></td>
+<td width="33.33%" align="center"><strong>Mavic 3E</strong></td>
+</tr>
+<tr>
+<td align="center"><strong>Mavic 3T</strong></td>
+<td align="center"><strong>Mavic 3T Advance</strong></td>
+<td align="center"><strong>Matrice 3D</strong></td>
+</tr>
+<tr>
+<td align="center"><strong>Matrice 3TD</strong></td>
+<td align="center"><strong>Matrice 4E</strong></td>
+<td align="center"><strong>Matrice 4T</strong></td>
+</tr>
+<tr>
+<td align="center"><strong>Matrice 4D</strong></td>
+<td align="center"><strong>Matrice 4TD</strong></td>
+<td align="center"><strong>Matrice 5T</strong></td>
+</tr>
+<tr>
+<td align="center"><strong>Matrice 5TD</strong></td>
+<td align="center"><strong>Matrice 300 RTK</strong></td>
+<td align="center"><strong>Matrice 350 RTK</strong></td>
+</tr>
+<tr>
+<td align="center"><strong>Matrice 400</strong></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+
+#### Industrial Payloads
+
+<table>
+<tbody>
+<tr>
+<td width="33.33%" align="center"><strong>XT2</strong></td>
+<td width="33.33%" align="center"><strong>H20</strong></td>
+<td width="33.33%" align="center"><strong>H20T</strong></td>
+</tr>
+<tr>
+<td align="center"><strong>H20N</strong></td>
+<td align="center"><strong>H30</strong></td>
+<td align="center"><strong>H30T</strong></td>
+</tr>
+<tr>
+<td align="center"><strong>L1</strong></td>
+<td align="center"><strong>L2</strong></td>
+<td align="center"><strong>L3</strong></td>
+</tr>
+<tr>
+<td align="center"><strong>P1-24mm</strong></td>
+<td align="center"><strong>P1-35mm</strong></td>
+<td align="center"><strong>P1-50mm</strong></td>
+</tr>
+</tbody>
+</table>
+
+---
 
 ### Flight Safety Disclaimer
 
@@ -74,7 +141,7 @@ sidebar_position: 1
 #### 1. Nature of Software Functions & Key Notice
 1. This software only provides **auxiliary technical support** for UAV mission planning. All generated missions are calculated based on available online terrain, building, geospatial and other public datasets. Due to inherent time limitations of data collection and updates, together with dynamic changes in real flight environments (such as newly added temporary obstacles, terrain alterations, airspace control adjustments, etc.), discrepancies may exist between such datasets and actual flight conditions, including but not limited to accuracy errors, missing information and delayed updates. The software makes no warranties in this regard.
 
-2. All missions generated by this software serve only as **reference material** for your flight planning. They do not constitute legally binding flight guidance or safety guarantees. You must independently and prudently assess flight feasibility and conduct flight risk assessments based on on-site surveys, applicable airspace authority regulations of the country/region of flight, real-time weather and other practical conditions. Do not execute flight missions solely relying on routes generated by this software.
+2. All missions generated by this software serve only as **reference material** for your flight planning. They do not constitute legally binding flight guidance or safety guarantees. You must independently and prudently assess flight feasibility and conduct flight risk assessments based on on-site surveys, applicable airspace authority regulations of the country/region of flight, real-time weather and other practical conditions. Do not execute flight missions solely relying on wayline generated by this software.
 
 #### 2. User Flight Safety Responsibilities and Obligations
 1. Users shall fully acknowledge inherent technical errors of UAVs in positioning accuracy, altitude measurement, attitude control and other aspects, which are beyond the control of this software. When planning missions with this software, you must reserve **sufficient safety altitude, safety separation and emergency buffer space** according to the UAV model, performance specifications, flight scenario and other practical conditions to fully mitigate collision, signal loss and other risks.
@@ -86,7 +153,7 @@ sidebar_position: 1
 #### 3. Scope of Disclaimer & Exclusion of Liability
 Given that this software only provides auxiliary mission planning functions, users shall bear full responsibility for flight safety. We shall not be liable for any direct, indirect, incidental, special or consequential damages or liabilities of any cause, including but not limited to the following scenarios:
 
-1. UAV equipment damage, loss, flight malfunctions or other hardware losses caused by discrepancies between mission data provided by the software and actual environments, or failure by users to carefully evaluate mission references and adjust routes according to real-world conditions;
+1. UAV equipment damage, loss, flight malfunctions or other hardware losses caused by discrepancies between mission data provided by the software and actual environments, or failure by users to carefully evaluate mission references and adjust wayline according to real-world conditions;
 
 2. Personal injury, third-party property damage, third-party claims and other personal or property losses arising from flight operations;
 
@@ -98,7 +165,7 @@ Given that this software only provides auxiliary mission planning functions, use
 
 6. Other losses and liabilities unrelated to the auxiliary functions of this software, or resulting from failure by users to fulfill safety obligations, violation of laws, regulations or this disclaimer.
 
-Special Statement: Regardless of whether a flight accident is related to auxiliary routes generated by this software, your use of the software constitutes acknowledgment that you assume full responsibility for flight safety. We shall bear no risks or liabilities associated with flight accidents.
+Special Statement: Regardless of whether a flight accident is related to auxiliary wayline generated by this software, your use of the software constitutes acknowledgment that you assume full responsibility for flight safety. We shall bear no risks or liabilities associated with flight accidents.
 
 #### 4. Other Terms
 1. We reserve the right to revise this disclaimer in response to legal updates, business adjustments and other practical circumstances. Revised terms will be published via reasonable channels including in-app pop-ups, official websites and official social accounts, and shall take effect upon publication. Continued use of the software after publication constitutes acceptance of the revised disclaimer. If you do not agree with the revised terms, cease use of the software immediately.

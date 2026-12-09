@@ -3,9 +3,13 @@ title: "航线导入"
 sidebar_position: 2
 ---
 
-![](/img/cn-img/WaylineManager/WaylineImport/0.png)
+## 航线导入
+
+![](/img/cn-img/导入航线2.jpg)
 
 航线导入入口见 [界面介绍](./Interface.md)
+
+---
 
 ### 1. 本地导入
 点击此区域可从本地多选导入大疆标准kmz航线；将kmz航线拖入该区域，也可导入
@@ -13,7 +17,7 @@ sidebar_position: 2
 ### 2. 外部导入
 点击此处后弹出外部导入面板，软件将自动读取已连接的USB设备，可读取DJI Fly/DJI Pilot内的航线列表并进行导入，该功能不支持IOS设备
 
-![](/img/cn-img/WaylineManager/WaylineImport/1.png)
+![](/img/cn-img/外部导入.jpg)
 
 #### 1. 设备列表
 此处显示通过USB连接电脑的设备列表，可手动切换设备读取航线数据
