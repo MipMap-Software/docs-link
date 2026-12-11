@@ -1,45 +1,35 @@
 ---
-title: "Add Waypoint"
+title: "Add Waypoints"
 sidebar_position: 4
 ---
-Click the ![](/img/en-img/WaypointWayline/AddWaypoint/image-0.png) button on the left panel to view the waypoint list.
 
-### 1. Direct Addition via Right-Click
+## Add Waypoints
 
-![](/img/en-img/WaypointWayline/AddWaypoint/image-1.png)
+Click the ![](/img/en-img/waypointlist.jpg) button on the left panel to open the waypoint list panel and view all waypoints in the current wayline.
 
-After adding the reference takeoff point, right-click the target position on the map to add a waypoint. Directly added waypoints **adopt global setting parameters**, which can be manually modified later.
+![](/img/en-img/addwaypoint.jpg)
 
+---
 
-### 2. Relative Addition via Right-Click
-If waypoints already exist in the scene, you can add a new waypoint relative to the last waypoint.
+### 1. Add a Waypoint at the Current Virtual Aircraft Position
+In virtual flight preview mode, press the `Space` shortcut key or use the add action button to generate a waypoint at the virtual aircraft’s current position.
+- The waypoint altitude is taken from the virtual aircraft’s current altitude; other parameters follow the global wayline configuration by default and can be edited separately later.
+- If you have manually adjusted the virtual aircraft altitude, the waypoint altitude may differ from the global altitude parameters.
 
-![](/img/en-img/WaypointWayline/AddWaypoint/image-2.png)
+> [!tip] Press Shift + Space to insert a new waypoint after the currently selected waypoint. The new waypoint inherits all parameters of the selected waypoint.
 
-Waypoints added in relative mode **inherit the setting parameters of the reference waypoint (the last waypoint)**, which can be manually modified later.
+### 2. Add a Waypoint Directly by Right-Clicking on the Map
+After configuring the reference takeoff point, right-click the target location on the map and select **Add Waypoint** to create it.
+Waypoints added this way **inherit global wayline parameters by default**, and each setting can be modified individually after creation.
 
+When the wayline already contains waypoints, you may insert a new waypoint before or after the last waypoint.
+Waypoints created this way **directly copy all parameters from the reference last waypoint**, and can be adjusted separately afterwards.
 
+### 3. Waypoint Color Indicator
+Waypoint icon colors help quickly identify waypoint status:
 
-### 3. Add Waypoint at Virtual Aircraft Position
-During virtual flight, press the Space shortcut key or use the add action to insert a waypoint at the virtual aircraft’s position.
+- **Green waypoint** ![](/img/en-img/Greenwaypoint.jpg): All waypoint parameters match the global wayline configuration.
 
-![](/img/en-img/WaypointWayline/AddWaypoint/3.gif)
+- **Blue waypoint** ![](/img/en-img/Bluewaypoint.jpg): The waypoint parameters have been modified individually and differ from global settings.
 
-For waypoints added here, **elevation uses the aircraft elevation, and other parameters match the global settings**, which can be manually modified later.
-
-The aircraft elevation matches global settings by default. It will differ from global settings if manually adjusted.
-
-
-
-Press Shift+Space to add a waypoint after the currently selected waypoint (e.g., waypoint No.4). The newly added waypoint inherits all parameters from waypoint No.4.
-
-
-
-### 4. Waypoint Styles
-![](/img/en-img/WaypointWayline/AddWaypoint/image-4.png)
-
-Waypoints are green ![](/img/en-img/WaypointWayline/AddWaypoint/image-5.png)![](/img/en-img/WaypointWayline/AddWaypoint/image-9.png) when all parameters match global settings.
-
-Waypoints are blue ![](/img/en-img/WaypointWayline/AddWaypoint/image-6.png)![](/img/en-img/WaypointWayline/AddWaypoint/image-10.png) when parameters differ from global settings.
-
-Waypoints are orange ![](/img/en-img/WaypointWayline/AddWaypoint/image-7.png)![](/img/en-img/WaypointWayline/AddWaypoint/image-11.png) when warnings exist (too close to ground, invalid action parameters, etc.).
+- **Orange waypoint** ![](/img/en-img/Orangewaypoint.jpg): The waypoint has an exception warning, such as insufficient height above ground or invalid action parameters, which requires inspection and correction.

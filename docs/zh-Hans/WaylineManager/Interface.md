@@ -2,58 +2,64 @@
 title: "界面介绍"
 sidebar_position: 1
 ---
-![](/img/cn-img/WaylineManager/Interface/0.png)
+
+## 界面介绍
+
+![](/img/cn-img/航线界面.jpg)
 
 ### 1. 航线搜索
-![](/img/cn-img/WaylineManager/Interface/1.png)在搜索框内输入关键词，航线列表将实时过滤出航线名称内包含关键词的航线
+在搜索框输入关键词，航线列表实时筛选，只展示航线名称匹配关键词的航线条目。
 
-### 2. 创建航线
-![](/img/cn-img/WaylineManager/Interface/2.png)点击此按钮弹出航线创建面板
+### 2. 航线过滤
+通过筛选选项，配置航线列表展示的飞行器机型、航线类型；未勾选的分类将隐藏，不在列表展示。
 
-![](/img/cn-img/WaylineManager/Interface/3.png)
+![](/img/cn-img/航线过滤.jpg)
 
-选择航线类型、飞行器及负载即可创建航线、进入航线参数编辑页
+### 3. 航线排序
+打开下拉菜单，选择航线列表的排序规则，调整航线展示顺序。
 
-### 3. 航线导入
-![](/img/cn-img/WaylineManager/Interface/4.png)点击此按钮，弹出航线导入面板，航线导入后可预览航线、修改参数  
-具体见章节 [航线导入](./WaylineImport.md)
+![](/img/cn-img/航线排序.jpg)
 
 ### 4. 航线多选
-![](/img/cn-img/WaylineManager/Interface/5.png)点击此按钮可进入航线列表的多选模式
+点击按钮进入多选模式。多选模式支持批量选中航线，执行批量删除、批量导出操作。
 
-![](/img/cn-img/WaylineManager/Interface/6.png)
+![](/img/cn-img/批量操作.jpg)
 
-多选模式下，可批量删除、导出选中的航线
+### 5. 航线导入
+点击唤起航线导入面板。导入航线后支持预览航线、调整航线参数，详细说明参见 [航线导入](./WaylineImport.md)。
 
-### 5. 列表排序
-![](/img/cn-img/WaylineManager/Interface/7.png)
+![](/img/cn-img/航线导入.jpg)
 
-此处可在下拉列表内设置航线列表的排序方式
+### 6. 创建航线
+点击唤起航线创建面板，选择航线类型、飞行器型号与载荷设备，确认后新建航线并进入航线参数编辑页面。
 
+![](/img/cn-img/创建航线.jpg)
 
-### 6. 航线过滤
-![](/img/cn-img/WaylineManager/Interface/8.png)
+### 7. 航线提示
+完成航线编辑后，系统自动校验航线参数，校验结果分为**提示**和**问题**两类并汇总在提示面板，用于提前排查风险、优化采集方案：
+- **提示**：优化建议类信息，不阻止航线仿真与飞行执行
+- **问题**：安全风险告警，可能存在飞行隐患
+![](/img/cn-img/提示.jpg)
+![](/img/cn-img/提示2.jpg)
 
-此处可控制航线列表显示哪些机型、哪些类型的航线，未勾选的将不显示
+### 8. 航线基础信息
+航线卡片展示航线基础信息：预览缩略图、飞行器机型、载荷型号、创建时间、更新时间、航线类型、关注状态。
 
-### 7. 航线基础信息
-![](/img/cn-img/WaylineManager/Interface/9.png)
+![](/img/cn-img/航线信息.jpg)
 
-此处显示航线的基础信息，包括预览图、机型、负载型号、创建时间、更新时间、航线类型、是否被关注
+- ![](/img/cn-img/航线图标.jpg)：标识当前航线类型
 
-![](/img/cn-img/WaylineManager/Interface/11.png)
+- ![](/img/cn-img/关注图标.jpg)：点击标记/取消关注该航线
 
-![](/img/cn-img/WaylineManager/Interface/12.png)告知航线类型，![](/img/cn-img/WaylineManager/Interface/13.png)告知航线是否被收藏，点击后可收藏航线
-
-### 8. 航线操作
-点击航线卡片右上角的![](/img/cn-img/WaylineManager/Interface/14.png)按钮，可对航线进行部分操作  
-具体见章节 [航线操作](./WaylineOperations.md)
-
-
-### 9. 飞行仿真
-航线被选中时，地图上将渲染航线，地图右上角将出现飞行仿真按钮![](/img/cn-img/WaylineManager/Interface/15.png)，点击后可对航线进行飞行仿真  
-具体见章节 [飞行仿真](./FlightSimulation.md)
+### 9. 航线操作
+点击航线卡片右上角 ![](/img/cn-img/航线.jpg) 按钮，唤起航线操作菜单。详细操作参见 [航线操作](./WaylineOperations.md)。
 
 ### 10. 航线分页
-![](/img/cn-img/WaylineManager/Interface/16.png)此处显示航线分页，可切换页面
+分页控件，用于切换航线列表页面，浏览更多航线。
+
+### 11. 飞行仿真
+选中目标航线后，地图渲染航线轨迹，同时在地图右上角显示飞行仿真按钮；
+
+点击按钮启动航线飞行仿真，详见 [飞行仿真](./FlightSimulation.md)
+
 

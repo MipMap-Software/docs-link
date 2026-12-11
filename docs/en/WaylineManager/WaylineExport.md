@@ -2,48 +2,52 @@
 title: "Wayline Export"
 sidebar_position: 4
 ---
-![](/img/en-img/WaylineManager/WaylineExport/image-1.png)
 
-Refer to [Interface Introduction](./Interface.md) for the entry of wayline operations.
-The software can export waylines to local storage, DJI Fly, or removable storage. The exported content includes the wayline KMZ file. For local export, it also contains the survey area KML and non-interpolated flight trajectory KML.
+## Wayline Export
+![](/img/en-img/exportwayline.jpg)
 
-### 1. Wayline splitting
-![](/img/en-img/WaylineManager/WaylineExport/image-3.png)
+Refer to [Interface Introduction](./Interface.md) for the wayline export entry.
 
-When wayline splitting is enabled, the program exports multiple wayline KMZ files. A set of algorithms ensures that the flight attitude, recording tasks and other settings of each sub-wayline remain consistent with the original single wayline.
+The software supports exporting waylines to local storage or directly to DJI Fly and mobile storage devices. The main exported file is a wayline KMZ. When exporting locally, additional KML files for the survey area and non-interpolated flight track are included.
 
-### 2. Export wayline to mobile device
-![](/img/en-img/WaylineManager/WaylineExport/image-4.png)
+---
 
-After configuring splitting parameters in the wayline export panel, click here to jump to the panel for quick wayline export to mobile devices.
+### 1. Wayline Split
+:::tip
+Enable split export when there are a large number of waypoints to prevent lag after the wayline is imported into the remote controller.
+:::
+After enabling wayline splitting, the system automatically generates multiple sub-wayline KMZ files. The algorithm ensures that flight attitude, recording tasks and other configurations of all sub-waylines remain consistent with the original wayline.
 
-### 3. Generic mobile devices (DJI Fly / DJI Pilot not installed)
-![](/img/en-img/WaylineManager/WaylineExport/image-5.png)
+### 2. Export Wayline to Mobile Device
+Click Export Wayline to Mobile Device to open the export panel.
 
-For generic devices, the software can automatically export waylines / split wayline segments to Internal Storage or Internal Storage/Download.
+#### General Mobile Devices (without DJI Fly / DJI Pilot)
+![](/img/en-img/directexport.jpg)
 
-### 4. DJI Pilot
-DJI Pilot supports wayline import. You can export directly to Internal Storage/Download via the software or manually copy the files, then import the wayline inside DJI Pilot.
+The software automatically exports the wayline and wayline segments to the device's internal storage or the `Download` folder in internal storage.
 
-### 5. DJI Fly
+#### DJI Pilot
+DJI Pilot supports native wayline import. You can export directly to `Internal Storage/Download` on the device, or copy the files manually, then import the wayline inside DJI Pilot.
 
-#### 1. Automatic replacement
-DJI Fly does not provide native wayline import. Waylines can only be "imported" by overwriting existing wayline files. The software provides a quick replacement export function (DJI RC or Android devices only).
+#### DJI Fly
+DJI Fly does not provide a native wayline import entry. Waylines can only be loaded by **replacing an existing wayline file**, via automatic replacement or manual replacement.
 
-![](/img/en-img/WaylineManager/WaylineExport/image-7.png)
+##### Automatic Replacement
+Only supported for DJI RC smart controllers and Android devices.
 
-Connect the smart controller / Android device with DJI Fly installed to your PC via USB and select file transfer mode. The software will list existing waylines in DJI Fly. Select the target wayline to overwrite and click export. The software will automatically replace thumbnails and wayline files.
+![](/img/en-img/replace.jpg)
+
+Connect the controller or Android device to the computer via USB and switch to file transfer mode. The software reads the existing wayline list in DJI Fly. Select the target wayline to overwrite and start export; the software automatically replaces the wayline file and thumbnail.
 
 :::tip
-The DJI Fly wayline list may keep thumbnail cache. Refresh the cache to correctly identify waylines afterwards.
-Locate the overwritten wayline in the DJI Fly wayline list, rename it and save to refresh the thumbnail cache.
+DJI Fly caches wayline thumbnails, so the old thumbnail may still be displayed after replacement. Locate the replaced wayline, rename it and save to refresh the thumbnail cache.
 :::
 
-#### 2. Manual replacement
-Manual replacement is required when the device cannot be recognized or for iOS devices. Connect the device to PC via USB, open the DJI Fly wayline storage path in File Explorer to replace the wayline. For Android devices:
+##### Manual Replacement
+For scenarios where the device cannot be recognized, or for iOS devices.
+- **Android**: Connect the computer via USB, navigate to `Android\data\dji.go.v5\files\waypoint\`, select the target wayline to replace, delete the original KMZ, copy the exported wayline KMZ into this folder and rename it to the original filename.
+![](/img/en-img/android.jpg)
+- **iOS**: The computer cannot write directly into the iOS file directory. First transfer the KMZ file to the phone, then manually replace the target wayline folder under DJI Fly `wayline_mission\` on the phone. Select the target wayline, delete the original KMZ, copy the exported KMZ into this folder and rename it to the original filename.
 
-![](/img/en-img/WaylineManager/WaylineExport/image-8.png)
-
-Navigate to the directory `Android\data\dji.go.v5\files\waypoint\`. Select a target wayline to overwrite (e.g. `1ABD4443-82FC-4FE4-8C0A-DE986951C2A7`). Copy the KMZ file generated by the software into this folder, delete the original `1ABD4443-82FC-4FE4-8C0A-DE986951C2A7.kmz`, and rename the copied KMZ file to `1ABD4443-82FC-4FE4-8C0A-DE986951C2A7.kmz`.
-
-The procedure is identical for iOS, but the iOS wayline directory is: `DJI Fly\wayline_mission\`
+### 3. Export to Local
+Click the Export button to save the wayline-related files to a local folder on your computer.

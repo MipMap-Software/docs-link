@@ -6,68 +6,133 @@ sidebar_position: 1
 ## 软件概述
 
 ### 功能清单
-| **功能** | |
-| --- | --- |
-| **1** | **支持行业级/消费级无人机航线规划** |
-| **2** | **支持航点航线、正射航线、四向倾斜/三向倾斜/井字倾斜/环绕倾斜航线、斜面航线规划** |
-| **3** | **支持导出航线Kmz、航迹Kml、航线测区Kml到本地/遥控器/移动设备/U盘** |
-| **4** | **支持从本地/DJI Pilot/DJI Fly导入标准Kmz航线、预览、编辑** |
-| **5** | **支持叠加本地 Mipmap Desktop/第三方 的dom/pnts/b3dm tiles、geotiff到场景内** |
-| **6** | **支持航线飞行仿真、仿真视频录制** |
 
+<table style="width: 100%; table-layout: fixed;">
+  <tbody>
+    <tr>
+      <td width="10%" align="center"><strong>01</strong></td>
+      <td><strong>支持行业级/消费级无人机航线规划</strong></td>
+    </tr>
+    <tr>
+      <td align="center"><strong>02</strong></td>
+      <td><strong>支持航点航线、巡逻航线、正射航线、四向倾斜/三向倾斜/井字倾斜/环绕倾斜航线、带状航线、斜面航线规划</strong></td>
+    </tr>
+    <tr>
+      <td align="center"><strong>03</strong></td>
+      <td><strong>支持导出航线 KMZ、航迹 KML、航线测区 KML 到本地/遥控器/移动设备/U盘</strong></td>
+    </tr>
+    <tr>
+      <td align="center"><strong>04</strong></td>
+      <td><strong>支持从本地/DJI Pilot/DJI Fly 导入标准 KMZ 航线、预览、编辑</strong></td>
+    </tr>
+    <tr>
+      <td align="center"><strong>05</strong></td>
+      <td><strong>支持叠加本地 Mipmap Desktop/第三方的 DOM/PNTS/B3DM Tiles/GLB Tiles、GeoTIFF 到场景内</strong></td>
+    </tr>
+    <tr>
+      <td align="center"><strong>06</strong></td>
+      <td><strong>支持航线飞行仿真、仿真视频录制</strong></td>
+    </tr>
+  </tbody>
+</table>
+
+---
 
 ### 支持设备清单
-| **型号** | **类型** |
-| --- | --- |
-| **air3** | **消费级无人机** |
-| **air3s** | **消费级无人机** |
-| | |
-| **mini4 pro** | **消费级无人机** |
-| **mini5 pro** | **消费级无人机** |
-| | |
-| **Lito** | **消费级无人机** |
-| | |
-| **Mavic 3** | **消费级无人机** |
-| **Mavic 3 Cine** | **消费级无人机** |
-| **Mavic 3 Classic** | **消费级无人机** |
-| **Mavic 3 Pro** | **消费级无人机** |
-| **Mavic 3 Pro Cine** | **消费级无人机** |
-| | |
-| **Mavic4 Pro** | **消费级无人机** |
-| | |
-| **经纬 M30** | **行业级无人机** |
-| **经纬 M30 T** | **行业级无人机** |
-| | |
-| **Mavic 3E** | **行业级无人机** |
-| **Mavic 3T** | **行业级无人机** |
-| **Mavic 3T Advance** | **行业级无人机** |
-| | |
-| **Matrice 3D** | **行业级无人机** |
-| **Matrice 3TD** | **行业级无人机** |
-| | |
-| **Matrice 4E** | **行业级无人机** |
-| **Matrice 4T** | **行业级无人机** |
-| | |
-| **Matrice 4D** | **行业级无人机** |
-| **Matrice 4TD** | **行业级无人机** |
-| | |
-| **Matrice 300 RTK** | **行业级无人机** |
-| **Matrice 350 RTK** | **行业级无人机** |
-| **Matrice 400** | **行业级无人机** |
-| | |
-| **XT2** | **行业级负载** |
-| **H20** | **行业级负载** |
-| **H20T** | **行业级负载** |
-| **H20N** | **行业级负载** |
-| **H30** | **行业级负载** |
-| **H30T** | **行业级负载** |
-| **L1** | **行业级负载** |
-| **L2** | **行业级负载** |
-| **L3** | **行业级负载** |
-| **P1-24mm** | **行业级负载** |
-| **P1-35mm** | **行业级负载** |
-| **P1-50mm** | **行业级负载** |
 
+#### 消费级无人机/全景无人机
+
+<table>
+  <tbody>
+    <tr>
+      <td width="33.33%" align="center"><strong>Air 3</strong></td>
+      <td width="33.33%" align="center"><strong>Air 3S</strong></td>
+      <td width="33.33%" align="center"><strong>Mini 4 Pro</strong></td>
+    </tr>
+    <tr>
+      <td align="center"><strong>Mini 5 Pro</strong></td>
+      <td align="center"><strong>Lito</strong></td>
+      <td align="center"><strong>Mavic 3</strong></td>
+    </tr>
+    <tr>
+      <td align="center"><strong>Mavic 3 Cine</strong></td>
+      <td align="center"><strong>Mavic 3 Classic</strong></td>
+      <td align="center"><strong>Mavic 3 Pro</strong></td>
+    </tr>
+    <tr>
+      <td align="center"><strong>Mavic 3 Pro Cine</strong></td>
+      <td align="center"><strong>Mavic 4 Pro</strong></td>
+      <td align="center"><strong>Avata 360</strong></td>
+      <td></td>
+    </tr>
+  </tbody>
+</table>
+
+#### 行业级无人机
+
+<table>
+  <tbody>
+    <tr>
+      <td width="33.33%" align="center"><strong>经纬 M30</strong></td>
+      <td width="33.33%" align="center"><strong>经纬 M30 T</strong></td>
+      <td width="33.33%" align="center"><strong>Mavic 3E</strong></td>
+    </tr>
+    <tr>
+      <td align="center"><strong>Mavic 3T</strong></td>
+      <td align="center"><strong>Mavic 3T Advance</strong></td>
+      <td align="center"><strong>Matrice 3D</strong></td>
+    </tr>
+    <tr>
+      <td align="center"><strong>Matrice 3TD</strong></td>
+      <td align="center"><strong>Matrice 4E</strong></td>
+      <td align="center"><strong>Matrice 4T</strong></td>
+    </tr>
+    <tr>
+      <td align="center"><strong>Matrice 4D</strong></td>
+      <td align="center"><strong>Matrice 4TD</strong></td>
+      <td align="center"><strong>Matrice 5T</strong></td>
+    </tr>
+    <tr>
+      <td align="center"><strong>Matrice 5TD</strong></td>
+      <td align="center"><strong>Matrice 300 RTK</strong></td>
+      <td align="center"><strong>Matrice 350 RTK</strong></td>
+    </tr>
+    <tr>
+      <td align="center"><strong>Matrice 400</strong></td>
+      <td></td>
+      <td></td>
+    </tr>
+  </tbody>
+</table>
+
+#### 行业级负载
+
+<table>
+  <tbody>
+    <tr>
+      <td width="33.33%" align="center"><strong>XT2</strong></td>
+      <td width="33.33%" align="center"><strong>H20</strong></td>
+      <td width="33.33%" align="center"><strong>H20T</strong></td>
+    </tr>
+    <tr>
+      <td align="center"><strong>H20N</strong></td>
+      <td align="center"><strong>H30</strong></td>
+      <td align="center"><strong>H30T</strong></td>
+    </tr>
+    <tr>
+      <td align="center"><strong>L1</strong></td>
+      <td align="center"><strong>L2</strong></td>
+      <td align="center"><strong>L3</strong></td>
+    </tr>
+    <tr>
+      <td align="center"><strong>P1-24mm</strong></td>
+      <td align="center"><strong>P1-35mm</strong></td>
+      <td align="center"><strong>P1-50mm</strong></td>
+    </tr>
+  </tbody>
+</table>
+
+---
 
 ### 飞行安全免责声明
 

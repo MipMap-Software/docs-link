@@ -2,32 +2,29 @@
 title: "Wayline Operations"
 sidebar_position: 3
 ---
-![](/img/en-img/WaylineManager/WaylineOperations/image-0.png)
 
-Refer to [Interface Introduction](./Interface.md) for the entry of wayline operations.
+## Wayline Operations
+![](/img/en-img/Operations2.jpg)
+
+Refer to [Interface Introduction](./Interface.md) for the location of the wayline operation entry.
+
+---
 
 ### 1. Rename
-Click to modify the name of the wayline.
+Click to enter editing mode and modify the name of the current wayline.
 
-![](/img/en-img/WaylineManager/WaylineOperations/image-3.png)
+### 2. Edit Wayline
+Click to jump to the wayline editing page and adjust all wayline parameters.
 
-### 2. Edit wayline
-Click to enter the wayline editing page.
+### 3. Export Wayline
+Click to open the wayline export panel. Single wayline export to local storage is supported. During export, the software generates two KML files simultaneously: a non-interpolated wayline trajectory KML (available for flight declaration) and a KML for the survey area boundary.
+See [Wayline Export](./WaylineExport.md) for detailed rules.
 
-### 3. Export wayline
-Click to pop up the wayline export panel for exporting a single wayline.
-When exporting a single wayline locally, the software automatically exports the non-interpolated trajectory KML (for flight filing) and survey area KML of the wayline synchronously.
-See [Wayline Export](./WaylineExport.md) for details.
+### 4. Show in Folder
+Click to open the file directory and locate the local storage path of this wayline file.
 
-### 4. Locate file
-Click to view the local path of the wayline file on the device.
+### 5. Duplicate Wayline
+Create a new wayline with identical parameters. It can be used as a backup or to quickly reuse existing parameters for missions with other aircraft.
 
-![](/img/en-img/WaylineManager/WaylineOperations/image-1.png)
-
-### 5. Duplicate wayline
-Create a full backup copy of the wayline with identical parameters. This can be used to quickly create waylines with the same parameters for other devices.
-
-![](/img/en-img/WaylineManager/WaylineOperations/image-2.png)
-
-### 6. Delete wayline
-Delete the wayline. This operation cannot be undone.
+### 6. Delete Wayline
+Delete the current wayline. Deleted data cannot be recovered, so please proceed with caution.

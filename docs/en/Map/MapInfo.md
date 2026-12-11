@@ -2,23 +2,27 @@
 title: "Map Information"
 sidebar_position: 3
 ---
-![](/img/en-img/Map/MapInfo/image-0.png)
 
-Some information is displayed at the bottom of the map.
+## Map Information
 
-### 1. Longitude at mouse cursor
-Shows the real-time longitude of the current mouse cursor position, taking terrain, models and tiles into account. If no entity exists under the cursor, this value retains the last updated value.
+![](/img/en-img/MapInfo.jpg)
 
-### 2. Latitude at mouse cursor
-Shows the real-time latitude of the current mouse cursor position, taking terrain, models and tiles into account. If no entity exists under the cursor, this value retains the last updated value.
+The status bar at the bottom of the map displays real‑time information about the cursor position and map reference data. The descriptions of each item are as follows:
 
-### 3. Map scale bar
-Indicates how many meters on the ground correspond to the pixel width at the bottom center of the map scene. For small-scale scenes, this scale also applies to the top edge of the map scene.
+---
 
-![](/img/en-img/Map/MapInfo/image-1.png)
+### 1. Cursor Longitude & Latitude
 
-### 4. Orthometric height at mouse cursor
-Shows the real-time orthometric height (EGM96) of the current mouse cursor position, taking terrain, models and tiles into account. If no entity exists under the cursor, this value retains the last updated value.
+Reads the longitude and latitude at the mouse cursor position in real time. Elevation calculation integrates terrain, 3D models and image tile data. If no pickable geographic feature lies beneath the cursor, the value remains the last valid pick result.
 
-### 5. Ellipsoidal height at mouse cursor
-Shows the real-time ellipsoidal height of the current mouse cursor position, taking terrain, models and tiles into account. If no entity exists under the cursor, this value retains the last updated value.
+### 2. Map Scale
+
+Indicates the scale of the current map view, representing the ground distance corresponding to the pixel width at the bottom of the status bar. For views of small survey areas, this scale also applies to the upper region of the map view.
+
+### 3. Cursor Altitude (EGM96)
+
+Reads the altitude at the mouse cursor position relative to the EGM96 geoid in real time. Calculation integrates terrain, 3D models and image tiles. If no pickable geographic feature lies beneath the cursor, the value remains the last valid pick result.
+
+### 4. Cursor Ellipsoidal Height
+
+Reads the height at the mouse cursor position relative to the reference ellipsoid in real time. Calculation integrates terrain, 3D models and image tiles. If no pickable geographic feature lies beneath the cursor, the value remains the last valid pick result.

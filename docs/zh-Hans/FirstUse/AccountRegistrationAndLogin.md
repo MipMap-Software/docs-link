@@ -1,14 +1,32 @@
 ---
 title: "账号注册与登录"
-sidebar_position: 3
+sidebar_position: 2
 ---
-安装好软件后，双击软件（桌面快捷方式），进入Mipmap Link注册/登录界面
+## 账号注册与登录
+### 注册账号
 
-![](/img/cn-img/FirstUse/AccountRegistrationAndLogin/image-0.png)
+安装好软件后，双击软件桌面快捷方式，进入MipMap Link登录界面。
 
-首次使用时，可点击`<立即注册>`按钮，进入mipmap官网注册账号
+首次使用需要注册账号。
 
-![](/img/cn-img/FirstUse/AccountRegistrationAndLogin/image-1.png)
+> [!tip] 注册步骤：
+>
+> 1. 点击立即注册，进入MipMap创建账号界面。
+> 2. 输入手机号与密码，获取验证码。
+> 3. 填入收到的验证码，即可完成注册。
 
-注册成功并登录后，即可进入`<航线列表>`页面
+![](/img/cn-img/注册账号.jpg)
+
+---
+
+### 登录账号
+
+输入手机号与密码，点击登录即可。若忘记密码，可通过手机号获取验证码登录。
+
+登录时可勾选"记住密码"和"自动登录"，之后打开软件可自动跳过登录过程。
+
+> [!warning] 请在信任的设备上进行该操作，以免造成账号泄露。
+
+![](/img/cn-img/登录账号.jpg)
+
 

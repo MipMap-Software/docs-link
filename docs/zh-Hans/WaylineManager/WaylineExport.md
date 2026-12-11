@@ -2,49 +2,52 @@
 title: "航线导出"
 sidebar_position: 4
 ---
-![](/img/cn-img/WaylineManager/WaylineExport/image-1.png)
 
-航线操作入口见 [界面介绍](./Interface.md)  
-软件可将航线导出至本地或Dji Fly/移动存储，导出内容为航线kmz文件，若是本地导出，导出内容还包含航线测区kml、未插值飞行轨迹kml
+## 航线导出
+![](/img/cn-img/航线导出.jpg)
+
+航线导出入口参见 [界面介绍](./Interface.md)
+
+软件支持将航线导出至本地，或直接导出到 DJI Fly、移动存储设备；导出主体文件为航线 KMZ。选择本地导出时，额外附带航线测区KML、未插值飞行轨迹KML。
+
+---
 
 ### 1. 航线拆分
-![](/img/cn-img/WaylineManager/WaylineExport/image-3.png)
-
-启用航线拆分时，程序会导出多个航线kmz文件，并通过一系列算法确保各个子航线的飞行姿态、录像任务等与原始单航线保持一致
+:::tip
+航点数量较多时，可开启拆分导出，防止航线导入遥控器后出现卡顿。
+:::
+开启航线拆分后，系统自动生成多个子航线KMZ文件，通过算法保证所有子航线的飞行姿态、录像任务等配置和原始航线保持一致。
 
 ### 2. 导出航线至移动设备
-![](/img/cn-img/WaylineManager/WaylineExport/image-4.png)
+点击导出航线至移动设备，跳转至导出面板。
 
-在航线导出面板设置好分割参数后，点击此处，可跳转至航线快捷导出至移动设备面板
+#### 普通移动设备（未安装 DJI Fly / DJI Pilot）
+![](/img/cn-img/普通移动设备.jpg)
 
-### 3. 普通移动设备（未安装DJI Fly / DJI Pilot）
-![](/img/cn-img/WaylineManager/WaylineExport/image-5.png)
+软件自动将航线、航线切片导出至设备内部存储，或内部存储`Download`目录。
 
-对于普通设备，软件可自动将航线 / 航线切片导出至 内部存储 或 内部存储/Download
+#### DJI Pilot
+DJI Pilot原生支持航线导入。可直接导出至设备`内部存储/Download`，也可手动复制文件，之后在DJI Pilot内完成航线导入。
 
-### 4. DJI Pilot
-DJI Pilot有航线导入功能，因此使用软件直接导出到 内部存储/Download 或者手动复制转移即可，而后在DJI Pilot内导入航线
+#### DJI Fly
+DJI Fly 不提供原生航线导入入口，只能通过**替换已有航线文件**实现航线加载，分为自动替换、手动替换两种方式。
 
-### 5. DJI Fly
+##### 自动替换
+仅支持 DJI RC 带屏遥控器、安卓设备。
 
-#### 1. 自动替换
-DJI Fly 没有航线导入功能，只能通过替换原有航线，实现“导入”的效果，软件提供了快捷替换导出的功能（仅支持DJI RC或安卓设备）
+![](/img/cn-img/替换航线.jpg)
 
-![](/img/cn-img/WaylineManager/WaylineExport/image-7.png)
-
-将 带屏遥控器 / 安装了DJI Fly的安卓设备 通过USB连接电脑，选择文件传输模式，软件将列出DJI Fly现有的航线，选择待替换的航线，点击导出，软件将自动执行缩略图替换、航线文件替换
+遥控器/安卓设备通过USB连接电脑，并切换为文件传输模式，软件会读取DJI Fly内现有航线列表。选中需要覆盖的目标航线并执行导出，软件自动完成航线文件与缩略图替换。
 
 :::tip
-DJI Fly航线列表可能存在缩略图缓存，为确保后续正确辨认航线，需要刷新缓存
-
-在DJI Fly航线列表找到被替换的航线，重命名航线并保存，即可刷新缩略图缓存
+DJI Fly会缓存航线缩略图，替换后可能显示旧缩略图。找到被替换的航线，执行一次重命名并保存，即可刷新缩略图缓存。
 :::
 
-#### 2. 手动替换
-当设备无法识别，或设备为ios时，需要手动替换实现航线导入，将设备通过USB与电脑连接，通过资源管理器，前往 DJI Fly 航线存储路径，进行航线替换，如安卓设备：
+##### 手动替换
+适用于设备识别失败、iOS设备场景。
+- **安卓** ：USB连接电脑，进入路径 `Android\data\dji.go.v5\files\waypoint\`，选中一条待替换航线，删除原有KMZ，将导出的航线KMZ复制到此目录并重命名为原航线文件名。
+![](/img/cn-img/android.jpg)
+- **iOS** ：电脑无法直接链路写入iOS文件目录，需先将KMZ文件传输至手机本地，再在手机端手动将文件替换至 DJI Fly `wayline_mission\` 下的目标航线文件夹。选中一条待替换航线，删除原有KMZ，将导出的航线KMZ复制到此目录并重命名为原航线文件名。
 
-![](/img/cn-img/WaylineManager/WaylineExport/image-8.png)
-
-在 Android\data\dji.go.v5\files\waypoint\ 目录，选择一个待替换航线（如 1ABD4443-82FC-4FE4-8C0A-DE986951C2A7 ），将软件生成的kmz文件复制进文件夹，删除原始 1ABD4443-82FC-4FE4-8C0A-DE986951C2A7.kmz 航线，将复制进入的kmz重命名为 1ABD4443-82FC-4FE4-8C0A-DE986951C2A7.kmz
-
-IOS步骤一致，但IOS航线文件目录为：DJI Fly\wayline_mission\
+### 3. 导出到本地
+点击导出按钮，将航线相关文件保存至电脑本地文件夹。

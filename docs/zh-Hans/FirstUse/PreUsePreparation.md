@@ -1,26 +1,29 @@
 ---
 title: "使用前准备"
-sidebar_position: 2
+sidebar_position: 3
 ---
+
+## 使用前准备
 软件使用前需要先对软件进行激活以及一些必要的偏好设置，点击软件右上角设置图标，打开设置面板。
 
-![](/img/cn-img/FirstUse/PreUsePreparation/image-0.png)
+![](/img/cn-img/设置.jpg)
+
+---
 
 ### 软件激活
 在`<许可证管理>`处，输入激活码（形如XXXX-XXXX-XXXX-XXXX），即可激活软件。 注意：如果重装系统，请务必重装前在软件内解绑激活码！
 
-![](/img/cn-img/FirstUse/PreUsePreparation/image-1.png)
+若账号内已有许可，可点击更换许可，从弹出的列表中选择许可绑定，即可激活软件。
 
-若已购买许可，可点击![](/img/cn-img/FirstUse/PreUsePreparation/image-5.png)，会弹出许可列表，选择可用许可，即可激活软件。
+![](/img/cn-img/许可证管理.jpg)
 
-![](/img/cn-img/FirstUse/PreUsePreparation/image-2.png)
+---
 
 ### 设置工作目录
 软件的`<工作目录>`默认为"C:\Users\{userName}\AppData\Roaming\mipmap-link\workspace"，其用于存放航线相关信息及航线成果，可根据需要进行自定义设置。
 
-![](/img/cn-img/FirstUse/PreUsePreparation/image-3.png)
+![](/img/cn-img/工作目录.jpg)
 
 修改工作目录前可控制是否移动原航线文件，勾选后会将当前工作目录下的文件移动至新工作目录。
 
-![](/img/cn-img/FirstUse/PreUsePreparation/image-4.png)
-
+![](/img/cn-img/修改工作目录.jpg)

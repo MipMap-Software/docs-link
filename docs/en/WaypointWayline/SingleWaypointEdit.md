@@ -1,37 +1,39 @@
 ---
-title: "Single Waypoint Edit"
+title: "Edit Single Waypoint"
 sidebar_position: 6
 ---
-### 1. Fine-grained parameter editing
-![](/img/en-img/WaypointWayline/SingleWaypointEdit/image-0.png)
 
-Click the button at [1] ![](/img/en-img/WaypointWayline/SingleWaypointEdit/image-1.png) on the left panel to open the waypoint list. Select a waypoint at [2] in the waypoint list, then select **Waypoint** at [3] ![](/img/en-img/WaypointWayline/SingleWaypointEdit/image-7.png) to view the current parameters of the waypoint.
+## Edit Single Waypoint
+### 1. Fine Parameter Editing
 
-Waypoint parameters follow global settings by default. You can also configure parameters independently. Before independent configuration, click the button ![](/img/en-img/WaypointWayline/SingleWaypointEdit/image-2.png) of the parameter to disable follow global ![](/img/en-img/WaypointWayline/SingleWaypointEdit/image-8.png), then you can set parameters separately. Click the button ![](/img/en-img/WaypointWayline/SingleWaypointEdit/image-8.png) again to enable follow global ![](/img/en-img/WaypointWayline/SingleWaypointEdit/image-2.png), and the parameter will automatically update to keep consistent with global settings.
+![](/img/en-img/waypointedit.jpg)
 
-### 2. Rough update of waypoint position
-Waypoints support translation and height adjustment. Click the waypoint on the map with the left mouse button to select and activate it.
+Waypoint parameters **follow global configuration by default**.
 
-When activated, press and hold the waypoint with the left mouse button and move the mouse to translate the waypoint. Release the left mouse button to finish editing.
+- Click the icon on the left panel to open the waypoint list, select the target waypoint, and switch to the Waypoint tab on the right panel to view its parameters.
+- Click the unlock icon ![](/img/en-img/dontfollow.jpg) next to the parameter to disable global follow and enable editing.
 
-When activated, hold Alt + left mouse button on the waypoint and move the mouse to adjust the waypoint elevation. Release the left mouse button to finish editing.
+- Click the lock icon ![](/img/en-img/follow2.jpg) again to resume global follow; the parameters will automatically sync to the global settings.
 
-![](/img/en-img/WaypointWayline/SingleWaypointEdit/image-0.gif)
+### 2. Visually Adjust Waypoint Position on the Map
+After selecting and activating a waypoint, you can drag it on the map to quickly adjust its position and altitude:
+- **Translate waypoint**: Hold the waypoint with the left mouse button and drag, then release to update the position.
 
-### 3. Waypoint right-click menu
-Select a waypoint in the left panel, then right-click.
+![](/img/en-img/Translatewaypoint.jpg)
 
-![](/img/en-img/WaypointWayline/SingleWaypointEdit/image-3.png)
+- **Modify altitude**: Hold `Alt + Left Mouse Button` and drag the waypoint to adjust its height.
 
-You can delete the waypoint, quickly clear actions on the waypoint, copy the waypoint's action list as a template, or set the waypoint as a no-RTH waypoint.
+![](/img/en-img/Modifyaltitude.jpg)
 
-After copying the action template, you can apply the template to other waypoints via the right-click menu.
+### 3. Waypoint Right-Click Menu
+Right-click a selected waypoint in the left waypoint list to perform the following operations:
 
-![](/img/en-img/WaypointWayline/SingleWaypointEdit/image-4.png)
+![](/img/en-img/menu.jpg)
 
-### 4. Swap waypoint positions
+- **Delete waypoint**: Delete the selected waypoint
+- **Clear actions**: Clear all actions of the selected waypoint
+- **Copy as action template**: Copy the action list of the current waypoint as an action template
+- **Apply action template to waypoint**: Apply the copied action template to the current waypoint
 
-In the left waypoint list, press and hold the waypoint icon ![](/img/en-img/WaypointWayline/SingleWaypointEdit/image-6.png) with the left mouse button, drag the waypoint up or down, and release the mouse at the target waypoint to swap the positions of the two waypoints.
-
-![](/img/en-img/WaypointWayline/SingleWaypointEdit/image-1.gif)
-
+### 4. Reorder Waypoints
+In the left waypoint list, hold and drag the waypoint entry up or down with the left mouse button, then release at the target position to adjust the execution order of the wayline.

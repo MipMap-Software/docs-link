@@ -1,24 +1,29 @@
 ---
-title: "Single Action Edit"
+title: "Edit Single Action"
 sidebar_position: 7
 ---
-### 1. Reorder actions
-Within the action list of a waypoint, press and hold the action with the left mouse button, move the mouse, and release at the target position to adjust the action order.
 
-Actions can only be reordered within the same waypoint.
+## Edit Single Action
+### 1. Reorder Actions
+In the waypoint action list, hold and drag the action entry with the left mouse button, then release at the target position to adjust the execution order of actions.
 
-![](/img/en-img/WaypointWayline/SingleActionEdit/image-0.gif)
+Actions can only be reordered within the same waypoint and cannot be dragged across different waypoints.
 
-### 2. Delete action
-Right-click the action to delete it via the right-click menu.
+![](/img/en-img/move.jpg)
 
-![](/img/en-img/WaypointWayline/SingleActionEdit/image-1.gif)
+### 2. Delete an Action
+Right-click the action, then select delete from the context menu.
 
-### 3. Edit action parameters
-![](/img/en-img/WaypointWayline/SingleActionEdit/image-0.png)
+![](/img/en-img/deleteaction.jpg)
 
-After selecting an action with the left mouse button, edit the action parameters in the **Action** panel on the right.
+### 3. Edit Action Parameters
+After selecting an action with the left mouse button, you can edit its parameters in the **Action** panel on the right.
 
+When modifying waypoint position, altitude, adding or removing actions, or changing action parameters, the virtual aircraft updates in real time to show the actual execution attitude after adjustment.
 
-![](/img/en-img/WaypointWayline/SingleActionEdit/image-2.png)
+![](/img/en-img/editaction.jpg)
 
+### 4. Switch Actions Using Shortcuts
+On the waypoint wayline editing page, you can tap or hold the arrow keys to quickly switch selected waypoints and actions:
+- `↑ / ↓`: Switch to the previous / next waypoint
+- `← / →`: Switch to the previous / next action within the current waypoint

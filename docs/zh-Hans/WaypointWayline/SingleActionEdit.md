@@ -2,24 +2,30 @@
 title: "单动作编辑"
 sidebar_position: 7
 ---
+
+## 单动作编辑
 ### 1. 调整动作顺序
-在航点的动作列表内，使用鼠标左键按下动作，而后移动鼠标，到达指定位置后松开鼠标，即可调整动作位置
+在航点动作列表中，鼠标左键按住动作条目拖动，移动至目标位置后松开，即可调整动作的执行顺序。
 
-动作位置只可在同一个航点内相互调整
+动作仅支持在同一个航点内部调整排序，不能跨航点拖动。
 
-![](/img/cn-img/WaypointWayline/SingleActionEdit/image-0.gif)
+![](/img/cn-img/动作顺序调整.jpg)
 
 ### 2. 删除动作
 鼠标右键单击动作，即可在右键菜单内删除动作
 
-![](/img/cn-img/WaypointWayline/SingleActionEdit/image-1.gif)
+![](/img/cn-img/删除动作.jpg)
 
 ### 3. 编辑动作参数
-![](/img/cn-img/WaypointWayline/SingleActionEdit/image-0.png)
 
-鼠标左键选中动作后，可在右侧"动作"![](/img/cn-img/WaypointWayline/SingleActionEdit/image-1.png)面板编辑动作参数
+鼠标左键选中动作后，可在右侧"动作"面板编辑动作参数。
 
+修改航点位置、高程等参数、添删动作、修改动作参数时，虚拟飞行器将实时响应参数变更，同步展示调整后的实际执行姿态。
 
+![](/img/cn-img/动作.jpg)
 
-![](/img/cn-img/WaypointWayline/SingleActionEdit/image-2.png)
+### 4. 快捷键切换动作
 
+在航点航线编辑页面，支持点按或长按方向键快速切换选中航点与动作：
+- `↑ / ↓`：切换上一个、下一个航点
+- `← / →`：切换当前航点内上一个、下一个动作

@@ -2,13 +2,14 @@
 title: "软件安装"
 sidebar_position: 1
 ---
+
+## 软件安装
+
 双击软件安装包（MipMapLink.exe），根据需求选择安装对象后，点击下一步，选择安装目录，点击安装即可完成Mipmap Link安装。
 
-![](/img/cn-img/FirstUse/SoftwareInstallation/image-0.png)
-
-
+![](/img/cn-img/软件安装.jpg)
 
 Mipmap Link需要硬件加速以支持三维场景的流畅渲染，软件启动时会检查硬件加速是否可用，若不可用，则会给出提示。硬件加速不可用时软件依旧可用，但渲染帧率可能受到较大影响。
 
-![](/img/cn-img/FirstUse/SoftwareInstallation/image-1.png)
+![](/img/cn-img/硬件检测.jpg)
 

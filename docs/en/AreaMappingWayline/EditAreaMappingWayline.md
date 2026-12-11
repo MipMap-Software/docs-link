@@ -1,54 +1,40 @@
 ---
-title: "Edit Area Mapping Wayline"
+title: "Edit Area AOI"
 sidebar_position: 1
 ---
 
-### 1. Draw Survey Area
-Use the left mouse button on the map to define the vertices of the survey area. After selecting all vertices, double-click or click the icon ![](/img/en-img/AreaMappingWayline/EditAreaMappingWayline/image-0.png) on the vertex to finish drawing the survey area.
+## Edit Area AOI
 
-Right-click to undo one vertex during drawing.
+### 1. Draw the AOI
+After setting the takeoff point, use the left mouse button to define the AOI vertices sequentially on the map. Once all vertices are selected, double-click the left mouse button or click the ![](/img/en-img/ok.jpg) icon on the vertex to finish drawing the AOI.
 
-Press Esc to restart drawing.
+- Right-click to undo the last vertex while drawing.
+- Press the `Esc` key to cancel the current drawing and restart.
 
-![](/img/en-img/AreaMappingWayline/EditAreaMappingWayline/0.gif)
+![](/img/en-img/areawayline.jpg)
 
-### 2. Delete Survey Area
-Left-click the survey area to activate it, then press Backspace or DELETE to delete the survey area.
 
-![](/img/en-img/AreaMappingWayline/EditAreaMappingWayline/1.gif)
+### 2. Edit AOI Vertices
+Click the AOI with the left mouse button to select it.
 
-### 3. Edit Survey Area Vertices
-Left-click the survey area to activate it.
+![](/img/en-img/editaoivertices2.jpg)
 
-### 4. Add Vertex
-Click the ![](/img/en-img/AreaMappingWayline/EditAreaMappingWayline/image-2.png) button to add a new vertex at the button position.
+- **Add Vertex**: Click the ![](/img/en-img/addvertex.jpg) button to add a new vertex at this position.
 
-![](/img/en-img/AreaMappingWayline/EditAreaMappingWayline/2.gif)
+- **Move Vertex**: Hold and drag the vertex ![](/img/en-img/movevertex.jpg) with the left mouse button to adjust its position. Release the left mouse button after moving to the target position.
 
-### 5. Delete Vertex
-Right-click on a vertex ![](/img/en-img/AreaMappingWayline/EditAreaMappingWayline/image-3.png) to remove that vertex.
+- **Delete Vertex**: Right-click the vertex ![](/img/en-img/deletevertex.jpg) to delete it.
 
-![](/img/en-img/AreaMappingWayline/EditAreaMappingWayline/3.gif)
+### 3. Translate, Rotate and Scale the AOI
+Click the AOI with the left mouse button to select it.
 
-### 6. Move Vertex
-Hold the left mouse button on the vertex ![](/img/en-img/AreaMappingWayline/EditAreaMappingWayline/image-3.png) and drag the mouse to reposition the vertex. Release the mouse once the target position is reached to finish moving.
+![](/img/en-img/editaoi2.jpg)
 
-![](/img/en-img/AreaMappingWayline/EditAreaMappingWayline/4.gif)
+- **Translate AOI**: Hold and drag the ![](/img/en-img/aoi.jpg) button with the left mouse button to translate the entire AOI. Release the left mouse button after moving to the target position.
 
-### 7. Translate, Rotate and Scale Survey Area
-Left-click the survey area to activate it.
+- **Rotate AOI**: Hold the `Ctrl` key and hold the ![](/img/en-img/aoi.jpg) button with the left mouse button while dragging to rotate the entire AOI. Release the left mouse button after rotating to the target angle.
 
-#### a. Translate Survey Area
-Hold the left mouse button on the ![](/img/en-img/AreaMappingWayline/EditAreaMappingWayline/image-5.png) handle and drag the mouse to translate the entire survey area. Release the mouse once the target position is reached to finish translation.
+- **Scale AOI**: Hold the `Ctrl` key and hold any vertex ![](/img/en-img/movevertex.jpg) with the left mouse button while dragging to scale the entire AOI. Release the left mouse button after adjusting to the target size.
 
-![](/img/en-img/AreaMappingWayline/EditAreaMappingWayline/5.gif)
-
-#### b. Rotate Survey Area
-Hold Ctrl + left mouse button on the ![](/img/en-img/AreaMappingWayline/EditAreaMappingWayline/image-5.png) handle and drag the mouse to rotate the entire survey area. Release the mouse once the target angle is reached to finish rotation.
-
-![](/img/en-img/AreaMappingWayline/EditAreaMappingWayline/6.gif)
-
-#### c. Scale Survey Area
-Hold Ctrl + left mouse button on the ![](/img/en-img/AreaMappingWayline/EditAreaMappingWayline/image-3.png) handle and drag the mouse to scale the entire survey area. Release the mouse once the target size is reached to finish scaling.
-
-![](/img/en-img/AreaMappingWayline/EditAreaMappingWayline/7.gif)
+### 4. Delete the AOI
+Click the AOI with the left mouse button to select it, then press the `Backspace` or `Delete` key to delete the AOI and redraw it.

@@ -2,53 +2,71 @@
 title: "Interface"
 sidebar_position: 1
 ---
-![](/img/en-img/WaylineManager/Interface/0.png)
 
-### 1. Wayline search
-![](/img/en-img/WaylineManager/Interface/1.png)Enter keywords in the search box. The wayline list will filter waylines in real time whose names contain the keywords.
+## Interface
 
-### 2. Create wayline
-![](/img/en-img/WaylineManager/Interface/2.png)Click this button to pop up the wayline creation panel.
+![](/img/en-img/interface.jpg)
 
-![](/img/en-img/WaylineManager/Interface/3.png)
+### 1. Wayline Search
+Enter keywords in the search box to filter the wayline list in real time; only wayline entries whose names match the keywords will be displayed.
 
-Select the wayline type, aircraft and payload to create a wayline and enter the wayline parameter editing page.
+### 2. Wayline Filter
+Use the filter options to configure the aircraft models and wayline types displayed in the wayline list. Unchecked categories will be hidden and not shown in the list.
 
-### 3. Import wayline
-![](/img/en-img/WaylineManager/Interface/4.png)Click this button to pop up the wayline import panel. After importing, you can preview the wayline and modify parameters.
-See chapter [Wayline Import](./WaylineImport.md) for details.
+![](/img/en-img/filter.jpg)
 
-### 4. Multi-select waylines
-![](/img/en-img/WaylineManager/Interface/5.png)Click this button to enter multi-select mode for the wayline list.
+### 3. Wayline Sorting
+Open the dropdown menu and select the sorting rule for the wayline list to adjust the display order of waylines.
 
-![](/img/en-img/WaylineManager/Interface/6.png)
+![](/img/en-img/sorting.jpg)
 
-In multi-select mode, you can batch delete and export selected waylines.
+### 4. Wayline Multi-select
+Click the button to enter multi-select mode. This mode allows you to select multiple waylines for batch deletion and batch export.
 
-### 5. List sorting
-![](/img/en-img/WaylineManager/Interface/7.png)
+![](/img/en-img/multi-select.jpg)
 
-Set the sorting method of the wayline list from the dropdown list.
+### 5. Import Wayline
 
-### 6. Wayline filter
-![](/img/en-img/WaylineManager/Interface/8.png)
+Click to open the wayline import panel. After importing a wayline, you can preview it and adjust its parameters. For details, see [Wayline Import](./WaylineImport.md).
 
-Control which aircraft models and wayline types are displayed in the wayline list. Unchecked items will be hidden.
+![](/img/en-img/importwayline.jpg)
 
-### 7. Basic wayline information
-![](/img/en-img/WaylineManager/Interface/9.png)
+### 6. Create New Wayline
+Click to open the wayline creation panel. Select the wayline type, aircraft model and payload device. After confirmation, a new wayline will be created and you will enter the wayline parameter editing page.
 
-This section shows basic wayline information, including preview thumbnail, aircraft model, payload model, creation time, update time, wayline type, and favorite status.
+![](/img/en-img/create.jpg)
 
-![](/img/en-img/WaylineManager/Interface/12.png)Indicates the wayline type. ![](/img/en-img/WaylineManager/Interface/13.png)Indicates whether the wayline is favorited. Click to favorite the wayline.
+### 7. Wayline Alerts
 
-### 8. Wayline operations
-Click the button ![](/img/en-img/WaylineManager/Interface/14.png) in the upper-right corner of the wayline card to perform partial operations on the wayline.
-See chapter [Wayline Operations](./WaylineOperations.md) for details.
+After wayline editing is completed, the system automatically validates wayline parameters. Validation results are grouped into **Tips** and **Issues** and summarized in the alert panel for advance risk checking and data collection plan optimization:
 
-### 9. Flight simulation
-When a wayline is selected, the wayline will be rendered on the map, and the flight simulation button ![](/img/en-img/WaylineManager/Interface/15.png) appears at the upper right of the map. Click it to run flight simulation for the wayline.
-See chapter [Flight Simulation](./FlightSimulation.md) for details.
+- **Tips**: Optimization suggestions that do not block wayline simulation or flight execution
+- **Issues**: Safety risk warnings indicating potential flight hazards
 
-### 10. Wayline pagination
-![](/img/en-img/WaylineManager/Interface/16.png)This area shows wayline pagination for page switching.
+![](/img/en-img/tips.jpg)
+
+
+### 8. Wayline Information
+The wayline card displays basic wayline information: preview thumbnail, aircraft model, payload model, creation time, update time, wayline type and favorite status.
+
+![](/img/en-img/information.jpg)
+
+- ![](/img/en-img/type.jpg)：Indicates the current wayline type
+
+- ![](/img/en-img/favorite.jpg)：Click to favorite or unfavorite this wayline
+
+### 9. Wayline Operations
+
+Click the button at the top-right corner of the wayline card ![](/img/en-img/Operations.jpg) to open the wayline operation menu. See [Wayline Operations](./WaylineOperations.md) for detailed instructions.
+
+### 10. Wayline Pagination
+
+Pagination control to switch pages of the wayline list and browse more waylines.
+
+### 11. Flight Simulation
+
+After selecting the target wayline, the wayline trajectory is rendered on the map, and the flight simulation button appears at the top right of the map.
+
+Click the button to start wayline flight simulation. See [Flight Simulation](./FlightSimulation.md) for details.
+
+
